@@ -25,7 +25,7 @@ Later rows are families to split using the same rule, not a sequence of oversize
 | Tool-cycle orientation | Core M1 | Trace execution and change a dispatcher; credit existing demonstrated evidence |
 | JS/Node runner | Core M2 | Relevant JS basics → task-file runner, output and failure handling |
 | Engineering delivery/recovery lab | Required M11, introduced with M2 and practiced through M3/M4 | Read-only Git inspection first; then the [agent review/CI experiment](projects/agent-review-ci-lab.md): one bounded change, seeded defects, deterministic checks, separate review, bounded repair, acceptance and recovery; ADR where justified. Up to 6 project hours over two weeks, inside the full topic's 12–18h. |
-| Small typed agent | Core M3 | Language/async/process checkpoints → validated tools, bounded loop and persistence |
+| Small typed agent | Core M3 | Runs beside the M2 runner as a paired track; each increment waits only for [its own M2 checkpoints](modules/typed-agent.md#entry-requirements) → validated tools, bounded loop and persistence |
 | Source/extension and real-worker adapter | Core M4 | Small-agent understanding → one source trace/extension, then a bounded worker contract |
 | Terminal and GUI collaboration | Required workflow outcomes | One reviewed real task, interruption/resume; later a bounded client/server ownership comparison |
 | Linux/runtime and coordination | Core M5/M7 | Single-host operation first; then durable two-worker recovery. Split overloaded scope at activation/reforecast. |

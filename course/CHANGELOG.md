@@ -5,6 +5,7 @@ Version-level changes to the course. Milestone IDs are stable, so evidence earne
 | Version | Date | Change |
 |---|---|---|
 | — | 2026-10-27 | Repository made shareable: pinned source submodules under `materials/sources/` (Pi at v1.4.0), module guides for M1–M4, M6, M8, M9 and M10, an online resource index, and learner-specific material kept out of the course. No milestone, criterion or estimate changed. |
+| v1.11 | 2026-11-15 | M2 no longer gates M3. The two run as one paired track on the runner, and each M3 increment waits only for [its own M2 checkpoints](modules/typed-agent.md#entry-requirements). The [charter](CHARTER.md#workload-and-teaching-rhythm) counts a paired track as the one primary module. No criterion, outcome or estimate changed. |
 | v1.10 | 2026-10-17 | Required [M19 Model Context Protocol](modules/mcp.md): protocol trace, learner-built server, two-host comparison, enforced boundaries (+13–18h). |
 | v1.9 | 2026-10-16 | Required [M18 Agent Skills](modules/agent-skills.md): select, author, evaluate and maintain one skill (+12–18h), based on a [five-repository review](../research/agent-skills-review-2026-10-16.md). |
 | v1.8 | 2026-10-06 | Project-first teaching: each session starts from a build, bug or experiment ([charter](CHARTER.md#project-first-teaching--adopted-october-6-2026), [project route](../ROADMAP.md#project-route)). Requirements unchanged. |

@@ -1,6 +1,6 @@
 # Distributed AI Agent Systems — roadmap
 
-Current curriculum: **v1.10, October 17, 2026** — nineteen milestones (M1–M19) in four stages, taught through one evolving project. Each milestone has a [module guide](course/modules/README.md). Milestone IDs are stable across revisions so links and learning credit carry forward; the [decision record](course/CHANGELOG.md) explains every change, and [HISTORY.md](HISTORY.md) locates earlier versions. This map is adaptable under the [course charter](course/CHARTER.md).
+Current curriculum: **v1.11, November 15, 2026** — nineteen milestones (M1–M19) in four stages, taught through one evolving project. Each milestone has a [module guide](course/modules/README.md). Milestone IDs are stable across revisions so links and learning credit carry forward; the [decision record](course/CHANGELOG.md) explains every change, and [HISTORY.md](HISTORY.md) locates earlier versions. This map is adaptable under the [course charter](course/CHARTER.md).
 
 ## How the course is taught
 
@@ -8,9 +8,9 @@ Start each session with a useful build, bug or experiment, introduce theory at t
 
 ## Start and schedule
 
-A new learner starts at M1 and M2: read the [M1 tool-cycle guide](course/modules/agent-tool-cycle.md), then begin the controllable local runner in the [project route](#project-route) with one observable check. Teach the next missing language/process concept inside that attempt and introduce [M11](course/modules/engineering-practice.md) E1/E2 Git inspection and recovery before substantial edits. A local runner needs no VPS or provider decision. A returning learner starts from their recorded evidence, not from the first chapter; calendar dates do not establish learning.
+A new learner starts at M1 and M2: read the [M1 tool-cycle guide](course/modules/agent-tool-cycle.md), then begin the controllable local runner in the [project route](#project-route) with one observable check. Teach the next missing language/process concept inside that attempt and introduce [M11](course/modules/engineering-practice.md) E1/E2 Git inspection and recovery before substantial edits. A local runner needs no VPS or provider decision. M3 can begin beside M2 as a paired track: its contract and validation increments start as soon as the runner has a task file to describe. A returning learner starts from their recorded evidence, not from the first chapter; calendar dates do not establish learning.
 
-Budget and active-work limits are owned by the charter: 15 hours/week, normally 10 core/labs, 3 project and 2 exploration, with one primary module and one active course project. New project options have no dates until activated. The [workload forecast](course/WORKLOAD.md) estimates remaining scope and counts overlap once. No overall finish date is promised.
+Budget and active-work limits are owned by the charter: 15 hours/week, normally 10 core/labs, 3 project and 2 exploration, with one primary module and one active course project; a paired track such as M2 with M3 counts as one. New project options have no dates until activated. The [workload forecast](course/WORKLOAD.md) estimates remaining scope and counts overlap once. No overall finish date is promised.
 
 Progress, dates and learning evidence live with the learner, not in the course plan. Keep them in your own planning system or a gitignored `private/` folder.
 
@@ -74,7 +74,7 @@ M1's historical evidence remains credited for the demonstrated capability. New c
 |---|---|
 | M1 | Small-script orientation as needed |
 | M2 | Tool-cycle orientation; language/process diagnostics determine the next lesson |
-| M3 | Relevant M2 language, async, file and process checkpoints; M11 E1/E2 before substantial agent edits |
+| M3 | M1 credit. M2 is not a gate: M3 runs beside it as a paired track, and each M3 increment needs only the M2 checkpoints named in the [M3 guide](course/modules/typed-agent.md#entry-requirements). M3 assessment still uses the real M2 runner. M11 E1/E2 before substantial agent edits |
 | M4 | M3; deeper Codex tracing also needs M12 R1 Rust readiness; K1–K5 completion is not required for initial source traces |
 | M12 | Relevant M2 programming readiness, then R1; relevant M14 ALG1/ALG2 and M15 DM1/DM2 support parsing/checking, and M13 A1/A2/A4 precede K4/K5 as needed. Credit demonstrated prerequisites without waiting for full M13–M15 completion. |
 | M16 | Relevant M2 functions/classes/interfaces/errors; use a small M3 artifact. Rust transfer follows M12 R1; full M16 is not a gate to starting M3/M4. |
@@ -92,7 +92,7 @@ M1's historical evidence remains credited for the demonstrated capability. New c
 | M10 | M19 MCP boundary decision and evidence, M18 skill evaluation/maintenance evidence, M17 design/comparison evidence, M7 durable work, M8 deployment, M9 serving/evaluation, M11 review/acceptance/recovery, M12 compiler evidence, M13–M15 foundation evidence and M16 comparative-design evidence; the teaching compiler need not be embedded in the agent |
 | M11 | E1/E2 with M2; E3 with a small testable program; E4–E6 during M3/M4 delivery. Full M11 is not a prerequisite to starting those lessons. |
 
-Stage II modules need dedicated time, but an unrelated source-reading requirement does not block an otherwise ready Linux lesson. Preparatory exploration can precede a full milestone without granting its completion. Keep one primary module; reorder eligible lessons under the charter instead of running every subject simultaneously.
+Stage II modules need dedicated time, but an unrelated source-reading requirement does not block an otherwise ready Linux lesson. Preparatory exploration can precede a full milestone without granting its completion. Keep one primary module, or one paired track where this table allows it; reorder eligible lessons under the charter instead of running every subject simultaneously.
 
 ## Subject boundaries
 

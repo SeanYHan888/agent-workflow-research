@@ -20,6 +20,7 @@ The learner explains the order of events for one run. Arbitrary task commands, s
 
 - M1 tool-cycle orientation. A language/process diagnostic decides the first lesson.
 - [M11 E1/E2](engineering-practice.md) Git inspection and recovery begin alongside M2, before substantial edits. Their time is charged to M11.
+- M2 does not have to finish before M3 starts. The two can run as one paired track on this runner, with each [M3 increment gated by specific M2 checkpoints](typed-agent.md#entry-requirements). All M2 checkpoints and the Boot.dev JavaScript completion goal remain required.
 
 ## Checkpoints
 

@@ -1,5 +1,9 @@
 # Workload forecast and scheduling method
 
+## November 15 M2/M3 pairing — v1.11
+
+M3 no longer waits for M2 to finish; the two run as one [paired track](CHARTER.md#workload-and-teaching-rhythm). No estimate changes: M2 stays 25–45h, M3 stays 35–55h and the total stays 609–943h. Pairing reorders hours and adds none, so each milestone advances at about half the pace it would have alone, and a runner window planned for M2 alone holds less of the runner. Split the week between one M2 increment and one M3 increment, and reforecast both from observed pace.
+
 ## October 17 MCP addition — v1.10
 
 Required [M19](modules/mcp.md) adds **13–18 directed hours**, taking **596–925 → 609–943h**. MC1 trace 2–3h, MC2 server 5–7h, MC3 host comparison 3–4h, MC4 boundary experiments 3–4h. Claude Academy A7/A8 are now charged here; the MCP chapter of the A6 API course, already reserved inside M3/M4, counts once where it overlaps with MC1. Reuse the runner, the M4 Pi trace and M18 evaluation fixtures without charging them again. No new weekly lane, deadline or owner; the 15h cap is retained and the temporary lower live allocation still applies.

@@ -15,9 +15,21 @@ The result is one agent that completes a fixture task through the runner, first 
 
 ## Entry requirements
 
-- The relevant M2 language, async, file and process checkpoints, normally M2.1–M2.5. M2.6 can finish in parallel.
+- M2 is not an entry gate. M3 starts once the M1 tool cycle is credited and runs beside M2 as a [paired track](../CHARTER.md#workload-and-teaching-rhythm) on the same artifact. Each increment needs only the M2 checkpoints in the table below, and M2.6 never gates M3.
 - [M11 E1/E2](engineering-practice.md) before substantial agent edits. E3–E6 are practiced on this artifact through M3/M4 and charged to M11.
-- Boot.dev TypeScript can run alongside the build; finishing it first is not required. The CS329Z S1 comparison waits for language/API readiness.
+- Boot.dev TypeScript can run alongside the build; finishing it first is not required. Take a TypeScript chapter after the JavaScript chapter that covers the same construct. The CS329Z S1 comparison waits for language/API readiness.
+
+| M3 increment | M2 evidence it needs first | What can proceed without it |
+|---|---|---|
+| 1. Contracts | None beyond M1; object and function basics | The whole increment. The task type and the M2.1 task fixture describe the same value, so write them together. |
+| 2. Validation | M2.1 for functions, modules and errors | Predicting which malformed fixtures the compiler catches |
+| 3. Scripted provider, bounded loop | M2.2 for awaited provider calls; M2.3 before tools run through the real runner | The loop against a tool interface backed by a stub that returns canned results |
+| 4. Persistence | M2.1 for file reads and writes; M2.3 for the kill during a tool call | Append and reload of session records without a child process |
+| 5. Cancellation | M2.5 | Cancelling a pending scripted provider call |
+| 6. Real provider and tests | M2.2; M2.5 for the cancellation tests | Scripted tests of the normal path and the validation failures |
+| 7. Baseline | Increment 3 complete | Choosing the fixture and the scoring |
+
+A stub stands in for the runner only until the matching M2 checkpoint is demonstrated. The M3 checkpoints below are assessed against the real runner, so pairing changes the order of work and leaves every M2 and M3 criterion in place.
 
 ## Checkpoints
 
