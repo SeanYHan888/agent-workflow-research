@@ -1,5 +1,9 @@
 # Workload forecast and scheduling method
 
+## November 15 code-mode comparison — v1.12
+
+Required [M4.9](modules/agent-harnesses.md#checkpoints) adds **3–4 directed hours**, taking M4 from 39–60h to 42–64h and the total from **609–943 → 612–947h**. It reuses the M1 fixture habits and the Pi codemode reading that M19 MC3 already needs, counted once. It has no deadline and needs no new owner: it runs inside the M4 owner or as an early two-hour exploration plus one core session.
+
 ## November 15 M2/M3 pairing — v1.11
 
 M3 no longer waits for M2 to finish; the two run as one [paired track](CHARTER.md#workload-and-teaching-rhythm). No estimate changes: M2 stays 25–45h, M3 stays 35–55h and the total stays 609–943h. Pairing reorders hours and adds none, so each milestone advances at about half the pace it would have alone, and a runner window planned for M2 alone holds less of the runner. Split the week between one M2 increment and one M3 increment, and reforecast both from observed pace.
@@ -29,7 +33,7 @@ The archived tool-cycle assessment credits M1. JS/Node has no subsequent assesse
 | M1 | 0 | Existing demonstrated tool-cycle work remains credited. |
 | M2 | 25–45 | JS/Node/Bash completion and process runner; TypeScript language work is charged to M3 below, although it also satisfies M2. |
 | M3 | 35–55 | Boot.dev TS, typed agent, validation/state/provider boundary, selected agent-component lessons and API-course share. |
-| M4 | 39–60 | Small-to-large source traces, Pi extension, worker adapter, terminal/GUI ownership and remaining API-course share. An estimated 6–10h of the former M4 envelope is allocated to Rust readiness and transferred to M12 R1. |
+| M4 | 42–64 | Small-to-large source traces, Pi extension, worker adapter, terminal/GUI ownership, the 3–4h code-mode comparison and remaining API-course share. An estimated 6–10h of the former M4 envelope is allocated to Rust readiness and transferred to M12 R1. |
 | M5 | 69–100 | Former F0 machine allowance transferred to M13; OS/concurrency mechanisms, socket/packet/failure experiments, security and existing operation/container/recovery labs; module breakdown counts overlap once. |
 | M6 | 35–55 | Python/tensor/attention bridge as needed, generation/cache/memory accounting and a single-host serving experiment. |
 | M7 | 70–105 | Existing 50–75h MIT/broker/coordination/comparison selection plus 20–30h D1–D3 local storage/index/transaction/recovery foundations. |
@@ -45,7 +49,7 @@ The archived tool-cycle assessment credits M1. JS/Node has no subsequent assesse
 | M17 | 24–36 | T2 Linux service, Q1 Quattro architecture, Q2 reversible extension and C1 comparison, each 6–9h. T1 reuses existing M4 GUI work. |
 | M18 | 12–18 | AS1 selection/anatomy 2–3h, AS2 authoring 4–6h, AS3 evaluation 4–6h, AS4 maintenance/transfer 2–3h. Existing M11/M4 instruction and genuinely shared experiments count once. |
 | M19 | 13–18 | MC1 protocol trace, MC2 learner-built server, MC3 two-host and CLI/skill comparison, MC4 boundary experiments; includes A7/A8. |
-| **Total** | **609–943** | Directed study and practical work, before contingency and optional exploration. |
+| **Total** | **612–947** | Directed study and practical work, before contingency and optional exploration. |
 
 This is a first bottom-up planning envelope, not an empirical prediction. A lower bound assumes substantial reuse and quick prerequisite mastery. The upper bound is not a guarantee: unfamiliar mathematics, full resource completion, unavailable hardware or repeated assessment gaps can exceed it. Update the affected row using observed pace, not arbitrary compression.
 
@@ -68,7 +72,7 @@ This is a first bottom-up planning envelope, not an empirical prediction. A lowe
 
 ## Capacity and uncertainty
 
-The normal **15h week** provides **13h directed work** (10 core/labs + 3 project) and **2h exploration**. Thus 609–943 directed hours imply approximately **47–73 active study weeks** before contingency. A provisional **20% revision/recovery allowance** gives approximately 731–1132 directed hours, or **56–87 active study weeks**, plus explicit breaks. These are planning ranges, not an agreed finish date. The allocation between core and project work can be adjusted explicitly within the total; a project-slot bottleneck can lengthen the calendar.
+The normal **15h week** provides **13h directed work** (10 core/labs + 3 project) and **2h exploration**. Thus 612–947 directed hours imply approximately **47–73 active study weeks** before contingency. A provisional **20% revision/recovery allowance** gives approximately 734–1136 directed hours, or **56–87 active study weeks**, plus explicit breaks. These are planning ranges, not an agreed finish date. The allocation between core and project work can be adjusted explicitly within the total; a project-slot bottleneck can lengthen the calendar.
 
 Planned breaks contribute zero required hours and create no catch-up debt; record them, and the date study resumes, in the learner's own plan.
 

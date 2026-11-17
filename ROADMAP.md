@@ -1,6 +1,6 @@
 # Distributed AI Agent Systems — roadmap
 
-Current curriculum: **v1.11, November 15, 2026** — nineteen milestones (M1–M19) in four stages, taught through one evolving project. Each milestone has a [module guide](course/modules/README.md). Milestone IDs are stable across revisions so links and learning credit carry forward; the [decision record](course/CHANGELOG.md) explains every change, and [HISTORY.md](HISTORY.md) locates earlier versions. This map is adaptable under the [course charter](course/CHARTER.md).
+Current curriculum: **v1.12, November 15, 2026** — nineteen milestones (M1–M19) in four stages, taught through one evolving project. Each milestone has a [module guide](course/modules/README.md). Milestone IDs are stable across revisions so links and learning credit carry forward; the [decision record](course/CHANGELOG.md) explains every change, and [HISTORY.md](HISTORY.md) locates earlier versions. This map is adaptable under the [course charter](course/CHARTER.md).
 
 ## How the course is taught
 
@@ -54,7 +54,7 @@ Each row is a learning destination, not one execution project. Larger milestones
 | I–II. Foundations | M13. Explain the machine executing a program | [A1–A4](course/modules/core-foundations.md): representation/logic, ISA/datapath/calls, caches/pipeline and linking/loading, with simulation and actual-target evidence distinguished. |
 | I–II. Foundations | M14. Analyze and implement algorithms/data structures | [ALG1–ALG4](course/modules/core-foundations.md): complexity/correctness, sequences/maps/trees/heaps, graphs and algorithm design including dynamic programming. |
 | I–III. Foundations | M15. Reason about programs and protocols | [DM1–DM4](course/modules/core-foundations.md): logic/proofs, induction/recurrences, graphs/state invariants, counting and discrete probability; learner derivations and unfamiliar variations. |
-| II. Reliable single-host systems | M4. Explain real harnesses and integration boundaries | Selected mini-swe-agent/Pi source, Pi extension and real-worker adapter; terminal and GUI session ownership. Retain required Codex source study after smaller traces and M12 R1 Rust readiness; compiler completion is not a prerequisite to initial harness reading. CS329Z design material supports harness/memory/framework comparisons without replacing source traces. |
+| II. Reliable single-host systems | M4. Explain real harnesses and integration boundaries | Selected mini-swe-agent/Pi source, Pi extension and real-worker adapter; terminal and GUI session ownership; direct tool calls compared with code mode in Claude Code, Codex and Pi. Retain required Codex source study after smaller traces and M12 R1 Rust readiness; compiler completion is not a prerequisite to initial harness reading. CS329Z design material supports harness/memory/framework comparisons without replacing source traces. |
 | I–II. Language and systems foundations | M12. Build and explain a small compiler | [R1/K1–K5](course/modules/systems-foundations.md): Rust ownership/types, lexing/parsing, scope/type checking, AST evaluator, bytecode compiler/VM, bounded optimization/native pipeline and a rustc mechanism trace. Learner-authored artifacts plus unfamiliar-change defense. |
 | II. Reliable single-host systems | M5. Operate an isolated service on Linux | OS processes/threads, virtual memory, files/I/O, permissions and scheduling; Linux services/logs, SSH, DNS/TCP/HTTP/TLS, routing/firewalls, VPS recovery, Docker images/volumes/networks and resource isolation. Use M13 A1–A4 for F0 machine prerequisites; require the [O1–O3/N1–N3/S1](course/modules/systems-foundations.md) OS, socket/framing, packet/failure and access-boundary evidence before orchestration. |
 | II. Reliable single-host systems | M6. Explain and measure model inference | Tensor/attention prerequisites, one-token generation, sampling, KV cache, prefill/decode, memory/latency accounting and single-host serving. Keep model execution distinct from the harness tool loop. |
@@ -75,7 +75,7 @@ M1's historical evidence remains credited for the demonstrated capability. New c
 | M1 | Small-script orientation as needed |
 | M2 | Tool-cycle orientation; language/process diagnostics determine the next lesson |
 | M3 | M1 credit. M2 is not a gate: M3 runs beside it as a paired track, and each M3 increment needs only the M2 checkpoints named in the [M3 guide](course/modules/typed-agent.md#entry-requirements). M3 assessment still uses the real M2 runner. M11 E1/E2 before substantial agent edits |
-| M4 | M3; deeper Codex tracing also needs M12 R1 Rust readiness; K1–K5 completion is not required for initial source traces |
+| M4 | M3; deeper Codex tracing also needs M12 R1 Rust readiness; K1–K5 completion is not required for initial source traces. The M4.9 code-mode comparison needs only M1 and M2.2 and can be taken early |
 | M12 | Relevant M2 programming readiness, then R1; relevant M14 ALG1/ALG2 and M15 DM1/DM2 support parsing/checking, and M13 A1/A2/A4 precede K4/K5 as needed. Credit demonstrated prerequisites without waiting for full M13–M15 completion. |
 | M16 | Relevant M2 functions/classes/interfaces/errors; use a small M3 artifact. Rust transfer follows M12 R1; full M16 is not a gate to starting M3/M4. |
 | M13 | M2 programming readiness for compiled examples; A1 before A2, A2 before A4; R1 only when choosing Rust implementations |
@@ -98,7 +98,7 @@ Stage II modules need dedicated time, but an unrelated source-reading requiremen
 
 | Subject | Core scope | Optional depth |
 |---|---|---|
-| Programming and agents | JS/TS/Node, targeted Python and required Rust foundations, tools/context/state, concurrency, source tracing, evaluation and bounded extensions | Full UI-framework study, rebuilding a complete commercial harness |
+| Programming and agents | JS/TS/Node, targeted Python and required Rust foundations, tools/context/state, direct and code-composed tool calls, concurrency, source tracing, evaluation and bounded extensions | Full UI-framework study, rebuilding a complete commercial harness |
 | Agent skills | M18 metadata and triggers, progressive loading, scoped workflows, evaluation, provenance, host assumptions and rollback | General skill marketplace, exhaustive repository completion or mandatory UI skill usage |
 | Model Context Protocol | M19 JSON-RPC messages, stateless requests and versioning, tools/resources, schema validation, errors/cancellation, stdio and HTTP transports, host tool-loading strategies, authorization and untrusted-content boundaries | General gateway/registry, every extension (Tasks, Apps, Skills over MCP) or publishing public servers |
 | Engineering practice | Git/GitHub collaboration, explicit specs, small reviewable changes, behavioral tests/TDD, proportionate ADRs, CI, mistake recovery and deliverable acceptance | Complex release automation, organization-wide process administration or extra ceremony without a project need |
