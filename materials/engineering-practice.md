@@ -33,6 +33,7 @@ The [M11 delivery lab](../course/projects/agent-review-ci-lab.md), accepted Octo
 | [Google review guidance](https://google.github.io/eng-practices/review/reviewer/looking-for.html) | Tests, functionality and review scope: can a test pass while the requirement fails, and what needs inspection? |
 | [Claude Code GitHub Actions](https://code.claude.com/docs/en/github-actions) | Concrete example of an agent inside an event-driven workflow. Inspect current setup, permissions and execution limits when preparing the lab; the provider is replaceable. |
 | [Existing GitHub automation investigation](../research/claude-github-automation-research.md) | Distinguish trigger, runner, deterministic checks, review feedback and repair; historical research does not prove an integration is installed. |
+| Optional: [Reviewable agent changes](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/workflows/reviewable-agent-changes.md), Claude Code Ultimate Guide at `71b3787`, read November 28, 2026 | Why a diff alone under-informs a reviewer and what an agent's rationale note records. Compare with the human review effort measured in the lab; read its “What is not established” section first. Community source, CC BY-SA 4.0. |
 | [Matt Pocock workflow study](../research/matt-pocock-skills-course-fit.md#two-important-composition-checks) | Explain how reviewing the wrong diff can miss the candidate, then ensure the experiment reviews the revision actually tested. |
 
 ## Feedback-to-fix loop

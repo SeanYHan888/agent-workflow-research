@@ -3,7 +3,7 @@
 Every web resource the course documents link to, grouped by kind, with the pages that assign it. Git repositories already pinned under [sources/](README.md#source-repositories) are omitted because they are in this repository. A link here is not an assignment: the linked course page names the section, its role and the checkpoint it serves.
 
 Regenerate after editing course documents; unversioned sites can change, so record the revision or date when assigning a section.
-160 resources.
+165 resources.
 
 
 ## Courses and lectures
@@ -174,6 +174,11 @@ Regenerate after editing course documents; unversioned sites can change, so reco
 | [reference container](https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo) | github.com | [computer-use](../course/modules/computer-use.md) |
 | [Playwright CLI](https://github.com/microsoft/playwright-cli) | github.com | [computer-use](../course/modules/computer-use.md) |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | github.com | [computer-use](../course/modules/computer-use.md) |
+| [Claude Code Ultimate Guide: agent harness engineering](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/core/agent-harness.md) | github.com | [agent-harnesses](../course/modules/agent-harnesses.md) |
+| [Claude Code Ultimate Guide: architecture](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/core/architecture.md) | github.com | [agent-harnesses](../course/modules/agent-harnesses.md) |
+| [Claude Code Ultimate Guide: skill design patterns](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/core/skill-design-patterns.md) | github.com | [agent-skills](../course/modules/agent-skills.md) |
+| [Claude Code Ultimate Guide: reviewable agent changes](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/workflows/reviewable-agent-changes.md) | github.com | [engineering-practice](engineering-practice.md) |
+| [Claude Code Ultimate Guide: sandbox isolation](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/security/sandbox-isolation.md) | github.com | [systems-reading-map](systems-reading-map.md) |
 
 ## Other references
 
