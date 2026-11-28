@@ -35,4 +35,19 @@ The [M11 delivery lab](../course/projects/agent-review-ci-lab.md), accepted Octo
 | [Existing GitHub automation investigation](../research/claude-github-automation-research.md) | Distinguish trigger, runner, deterministic checks, review feedback and repair; historical research does not prove an integration is installed. |
 | [Matt Pocock workflow study](../research/matt-pocock-skills-course-fit.md#two-important-composition-checks) | Explain how reviewing the wrong diff can miss the candidate, then ensure the experiment reviews the revision actually tested. |
 
+## Feedback-to-fix loop
+
+For [M11 E7](../course/modules/engineering-practice.md#feedback-to-fix-loop-e7), added November 16, 2026. The [source review](../research/feedback-to-fix-workflow-2026-11-15.md) explains each selection and what was not verified. Reading is included in E7's 4–6 hours; read the passage a step needs, not the whole list first.
+
+| Source | Focus and use |
+|---|---|
+| [“All Code Is Slop (Except Mine)”, Lauren Tan](https://www.youtube.com/watch?v=O_zcc6Xl12g), 17 min, published November 14, 2026 | Before step 1: write down whether better instructions, tests or architecture matter most for trusting an agent's change, then watch 2:03–9:40 and compare. The reported team figures are the speaker's own and unchecked. |
+| magpie [`docs/contributors.md`](https://github.com/yetone/magpie/blob/881497507c0aeeb2756f61b590b76a77131cedcf/docs/contributors.md), “Look for harm first” | Step 1: a worked harm screen for reports and contributions from strangers. Compare its stop conditions with the learner's own triage note. |
+| pstack [`correct`](sources/skills/cursor-plugins/pstack/skills/correct/SKILL.md) and [`principle-encode-lessons-in-structure`](sources/skills/cursor-plugins/pstack/skills/principle-encode-lessons-in-structure/SKILL.md), pinned | Step 3: fix a class of mistake at the highest level that works, with prose last. Read as a workflow example; running the skill is not the exercise. |
+| magpie [`LESSONS.md`](https://github.com/yetone/magpie/blob/881497507c0aeeb2756f61b590b76a77131cedcf/LESSONS.md), first 90 lines | Step 3: the rule, reason, evidence format and a promotion rule. Pick one lesson and name the cheapest check that would have caught it. |
+| pstack [guide 7: overnight](sources/skills/cursor-plugins/pstack/docs/guide/07-overnight.md), pinned | Step 4: what must be true before a loop runs unattended. E7 stops before that point; use it to name what is still missing. |
+| Optional: pstack [`create-verification-skill`](sources/skills/cursor-plugins/pstack/skills/create-verification-skill/SKILL.md) and [`make-bot-ui`](sources/skills/cursor-plugins/pstack/skills/make-bot-ui/SKILL.md) | A feature map for runtime verification, usable as the [M18](../course/modules/agent-skills.md) authored skill, and the intake side of a bot. Deploying an intake page is outside E7. |
+
+The magpie links are permalinks to the commit read on November 15. The pstack pin predates the statechart tooling named in the talk; E7 does not need it. Recheck the video and the magpie files at lesson preparation, because that project changes many times a day.
+
 Primary Google and Claude pages were checked October 1 in the course discussion. Pin the selected action/model and record the actual configuration at execution; do not infer current runtime behavior from this reading map.

@@ -1,6 +1,6 @@
 # Feedback-to-fix workflows: how agent-built projects turn a public report into a shipped fix
 
-Source review, November 15, 2026. Question: **what has to be true before an agent can take a bug report from the public, fix it and ship it without a human reading the code, and which sources teach those parts?** This page is research; it adds no required coursework until the [roadmap](../ROADMAP.md) says so.
+Source review, November 15, 2026. Question: **what has to be true before an agent can take a bug report from the public, fix it and ship it without a human reading the code, and which sources teach those parts?** This page is research; required coursework is whatever the [roadmap](../ROADMAP.md) says, and the proposal below was adopted on November 16.
 
 ## The workflow in one picture
 
@@ -92,6 +92,8 @@ One new M11 unit, **E7 — feedback-to-fix loop**, 4–6 hours, after the review
 Evidence: the report, the red and green runs, the new check failing on the old code, the refused report, and the learner's account of what a human still had to decide. A public bot, a hosted webhook and automatic merging stay out of scope: they need separate authorization and add no mechanism the local loop lacks.
 
 Estimated effect if adopted: M11 12–18h → 16–24h. No dates.
+
+Adopted November 16, 2026 as [M11 E7](../course/modules/engineering-practice.md#feedback-to-fix-loop-e7) in curriculum v1.13. The module guide now owns the unit; this page stays as the dated source record.
 
 ### A first two hours
 

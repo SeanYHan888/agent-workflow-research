@@ -44,7 +44,7 @@ No formal prerequisites beyond a computer and a terminal. The course teaches Jav
 | III. Distributed systems | M7 durable distributed work and message brokers · M8 Kubernetes · M9 efficient and distributed inference |
 | II–IV. Agentic Linux and capstone | M17 T3 Code and Omarchy Quattro · M10 publish and defend an agent-first Linux distribution |
 
-Estimated total: 612–947 directed hours at about 15 hours a week ([forecast](course/WORKLOAD.md)). Milestones are learning destinations, not calendar dates; each is assessed by a working artifact, the learner's explanation and an unfamiliar change ([rubric](course/ASSESSMENT.md)).
+Estimated total: 616–953 directed hours at about 15 hours a week ([forecast](course/WORKLOAD.md)). Milestones are learning destinations, not calendar dates; each is assessed by a working artifact, the learner's explanation and an unfamiliar change ([rubric](course/ASSESSMENT.md)).
 
 ## For agents teaching this course
 

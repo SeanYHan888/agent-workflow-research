@@ -76,7 +76,7 @@ The university selections, Claude materials and source-code studies overlap. Reu
 | Milestone | Main materials and role | Boundary |
 |---|---|---|
 | M1 | Selected learn-claude-code s01/s02 and tiny Python orientation; [catalog](resource-catalog.md) | Preserve credited tool-cycle evidence; use for gaps or comparison |
-| M11 | [Engineering reading map](engineering-practice.md): Git/GitHub docs, review guidance, ADR/TDD sources and installed workflow skills | Explain the workflow and inspect its evidence; skill execution alone is not acceptance |
+| M11 | [Engineering reading map](engineering-practice.md): Git/GitHub docs, review guidance, ADR/TDD sources, installed workflow skills and the feedback-to-fix sources for E7 | Explain the workflow and inspect its evidence; skill execution alone is not acceptance |
 | M2/M3 | Boot.dev JS/TS ordered curriculum; official Node Learn/API; selected YDKJS; YSAP Bash; CS329Z components after readiness | Language goals plus runner/agent capability checks; no full API-reference reading assignment |
 | M4 | Mini-swe-agent → Pi → Codex; M12 R1 Rust readiness; selected official Claude courses/API/MCP material and CS329Z harness design | [Advanced selections](advanced-study.md); short Tau/nanocode comparisons and optional OpenCode |
 | M16 | [Paradigm/design source map](../course/modules/programming-paradigms.md): Python functional HOWTO, TS Handbook and Rust Book selections | Required FP/OOD and comparative design; reuse syntax lessons, full reference-course completion optional |

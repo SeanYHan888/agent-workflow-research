@@ -1,5 +1,9 @@
 # Workload forecast and scheduling method
 
+## November 16 feedback-to-fix loop — v1.13
+
+Required [M11 E7](modules/engineering-practice.md#feedback-to-fix-loop-e7) adds **4–6 directed hours**, taking M11 from 12–18h to 16–24h and the total from **612–947 → 616–953h**. Intake 1h, fix 1.5–2h, lesson 1–2h and defense 0.5–1h, including the selected reading. It reuses the runner and the checks from the agent review/CI lab, counted once. It has no deadline and needs no new owner: it follows the review lab in the same owner, as one project slice of about two weeks at three project hours a week.
+
 ## November 15 code-mode comparison — v1.12
 
 Required [M4.9](modules/agent-harnesses.md#checkpoints) adds **3–4 directed hours**, taking M4 from 39–60h to 42–64h and the total from **609–943 → 612–947h**. It reuses the M1 fixture habits and the Pi codemode reading that M19 MC3 already needs, counted once. It has no deadline and needs no new owner: it runs inside the M4 owner or as an early two-hour exploration plus one core session.
@@ -40,7 +44,7 @@ The archived tool-cycle assessment credits M1. JS/Node has no subsequent assesse
 | M8 | 20–35 | Kubernetes lifecycle, networking/state/resources and recovery using the existing service. |
 | M9 | 40–65 | Selected kernels/vLLM/batching/quantization/speculation/parallelism study and bounded measurements. |
 | M10 | 53–85 | Existing 35–55h integration/evaluation/failure defense plus 18–30h for a narrow distribution image, update/recovery and release packet. Reuse prior components; reforecast after the base/target decision. |
-| M11 | 12–18 | Initial Git/recovery/testing/review/ADR/acceptance instruction woven through M2–M4. |
+| M11 | 16–24 | Initial Git/recovery/testing/review/ADR/acceptance instruction woven through M2–M4 (12–18h), plus the 4–6h E7 feedback-to-fix loop after the review lab. |
 | M12 | 60–95 | R1 Rust foundations and K1–K5 typed language/compiler/VM/optimization/backend/rustc defense; includes the reading-bridge allowance transferred from M4. |
 | M13 | 24–36 | A1–A4 representation/logic, instruction execution/calls, cache/pipeline and link/load; includes former F0 6–10h. |
 | M14 | 30–45 | ALG1–ALG4 analysis, structures, graphs and algorithm design; targeted Python/Rust implementations and correctness defense. |
@@ -49,7 +53,7 @@ The archived tool-cycle assessment credits M1. JS/Node has no subsequent assesse
 | M17 | 24–36 | T2 Linux service, Q1 Quattro architecture, Q2 reversible extension and C1 comparison, each 6–9h. T1 reuses existing M4 GUI work. |
 | M18 | 12–18 | AS1 selection/anatomy 2–3h, AS2 authoring 4–6h, AS3 evaluation 4–6h, AS4 maintenance/transfer 2–3h. Existing M11/M4 instruction and genuinely shared experiments count once. |
 | M19 | 13–18 | MC1 protocol trace, MC2 learner-built server, MC3 two-host and CLI/skill comparison, MC4 boundary experiments; includes A7/A8. |
-| **Total** | **612–947** | Directed study and practical work, before contingency and optional exploration. |
+| **Total** | **616–953** | Directed study and practical work, before contingency and optional exploration. |
 
 This is a first bottom-up planning envelope, not an empirical prediction. A lower bound assumes substantial reuse and quick prerequisite mastery. The upper bound is not a guarantee: unfamiliar mathematics, full resource completion, unavailable hardware or repeated assessment gaps can exceed it. Update the affected row using observed pace, not arbitrary compression.
 
@@ -58,8 +62,8 @@ This is a first bottom-up planning envelope, not an empirical prediction. A lowe
 - **One runner → typed agent → adapter → service → distributed capstone.** Initial implementation belongs to its first milestone; subsequent rows pay for the new mechanism, integration and fresh assessment. No repeated greenfield agent builds.
 - **MIT D1–D6: 20–27h inside M7**, replacing generic distributed-theory reading. The broker selection's **16–18h is also inside M7**, including its two six-hour labs. Shared failure traces are performed once; theory and hands-on experiments are distinct work. The remainder of M7 covers orchestration, integration and comparison.
 - **Stanford S1–S4: 20–28h inside M3/M4/M7/M10**, replacing equivalent component, harness, comparison and evaluation lessons. Do not add a second Stanford course total. Use the same baseline and evaluation fixtures.
-- **M11's 12–18h is separately counted once.** On a week containing two hours of initial Git instruction, deduct those two hours from that week's M2/M3 lesson allocation. Later routine review is already included in each artifact's effort, not another M11 surcharge.
-- **October 1 M11 delivery substitution:** the [agent review/CI experiment](projects/agent-review-ci-lab.md) uses up to six hours already reserved for the generic delivery/recovery slice, including setup and assessment. No added hours in the total. Reuse one small artifact and existing tooling; narrow or reforecast if setup exceeds the estimate rather than hiding extra work.
+- **M11's 16–24h is separately counted once.** On a week containing two hours of initial Git instruction, deduct those two hours from that week's M2/M3 lesson allocation. Later routine review is already included in each artifact's effort, not another M11 surcharge.
+- **October 1 M11 delivery substitution:** the [agent review/CI experiment](projects/agent-review-ci-lab.md) uses up to six hours already reserved for the generic delivery/recovery slice, including setup and assessment. No added hours in the total. E7 (v1.13) is separate, later work on the same artifact and is the only M11 addition since. Reuse one small artifact and existing tooling; narrow or reforecast if setup exceeds the estimate rather than hiding extra work.
 - **Boot.dev JS/TS completion remains required.** JS is charged to M2; TS to M3. Selected source explanations do not imply that either course is complete.
 - **The Claude API course remains a completion goal.** Reserve roughly 14–20h across M3/M4 for its approximately nine hours of content plus practice; this allowance is inside those rows. Shared exercises can count once, but unviewed/uncompleted content cannot be silently removed. Recheck actual remaining content and pace at entry.
 - **Terminal pilot: four hours within M4's estimate**, potentially performed early using the project allowance. Debit it from M4 when completed; no extra four-hour addition. GUI and worker trials are also M4 work.
@@ -72,7 +76,7 @@ This is a first bottom-up planning envelope, not an empirical prediction. A lowe
 
 ## Capacity and uncertainty
 
-The normal **15h week** provides **13h directed work** (10 core/labs + 3 project) and **2h exploration**. Thus 612–947 directed hours imply approximately **47–73 active study weeks** before contingency. A provisional **20% revision/recovery allowance** gives approximately 734–1136 directed hours, or **56–87 active study weeks**, plus explicit breaks. These are planning ranges, not an agreed finish date. The allocation between core and project work can be adjusted explicitly within the total; a project-slot bottleneck can lengthen the calendar.
+The normal **15h week** provides **13h directed work** (10 core/labs + 3 project) and **2h exploration**. Thus 616–953 directed hours imply approximately **47–73 active study weeks** before contingency. A provisional **20% revision/recovery allowance** gives approximately 739–1144 directed hours, or **57–88 active study weeks**, plus explicit breaks. These are planning ranges, not an agreed finish date. The allocation between core and project work can be adjusted explicitly within the total; a project-slot bottleneck can lengthen the calendar.
 
 Planned breaks contribute zero required hours and create no catch-up debt; record them, and the date study resumes, in the learner's own plan.
 

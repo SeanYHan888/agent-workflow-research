@@ -7,7 +7,7 @@ These investigations preserve findings and open questions. Inclusion here does n
 | [MIT 6.5840](mit-65840-course-fit.md) | Spring 2026 distributed-systems syllabus, actual lab dependencies and bounded M7 selection |
 | [Stanford CS329Z](stanford-cs329z-course-fit.md) | Fall 2026 agent-engineering syllabus, release/access limits and embedded design/evaluation selections |
 | [Five agent-skill collections](agent-skills-review-2026-10-16.md) | October 16 review of Matt Pocock, pstack, HumanLayer, Emil Kowalski and Addy Osmani; current per-skill purposes, dependencies and M18 selections |
-| [Feedback-to-fix workflows](feedback-to-fix-workflow-2026-11-15.md) | November 15 review of a talk, pstack and magpie: what lets an agent turn a public report into a shipped fix; proposes an M11 unit, not yet adopted |
+| [Feedback-to-fix workflows](feedback-to-fix-workflow-2026-11-15.md) | November 15 review of a talk, pstack and magpie: what lets an agent turn a public report into a shipped fix; source record for required M11 E7, adopted November 16 (v1.13) |
 | [Matt Pocock skills](matt-pocock-skills-course-fit.md) | Source-pinned survey of eleven engineering skills for M11, including review-coverage limits |
 | [Cua course fit](cua-course-fit.md) | I006 optional computer-use lab; runtime feasibility and bounded experiment |
 | [Autonomous job pipeline](autonomous-job-pipeline-plan.md) | Applied-project proposal for coding/research jobs, within the course project allocation when selected |

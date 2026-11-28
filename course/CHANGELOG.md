@@ -5,6 +5,7 @@ Version-level changes to the course. Milestone IDs are stable, so evidence earne
 | Version | Date | Change |
 |---|---|---|
 | — | 2026-10-27 | Repository made shareable: pinned source submodules under `materials/sources/` (Pi at v1.4.0), module guides for M1–M4, M6, M8, M9 and M10, an online resource index, and learner-specific material kept out of the course. No milestone, criterion or estimate changed. |
+| v1.13 | 2026-11-16 | Required [M11 E7](modules/engineering-practice.md#feedback-to-fix-loop-e7): a local feedback-to-fix loop on the runner, from an untrusted written report to a verified fix and a lesson encoded as a check (+4–6h), based on a [source review](../research/feedback-to-fix-workflow-2026-11-15.md). A public bot, hosted webhook and automatic merging are out of scope. |
 | v1.12 | 2026-11-15 | Required [M4.9](modules/agent-harnesses.md#checkpoints): direct tool calls compared with code mode in Claude Code, Codex and Pi (+3–4h). It needs only M1 and M2.2 and can be taken early. |
 | v1.11 | 2026-11-15 | M2 no longer gates M3. The two run as one paired track on the runner, and each M3 increment waits only for [its own M2 checkpoints](modules/typed-agent.md#entry-requirements). The [charter](CHARTER.md#workload-and-teaching-rhythm) counts a paired track as the one primary module. No criterion, outcome or estimate changed. |
 | v1.10 | 2026-10-17 | Required [M19 Model Context Protocol](modules/mcp.md): protocol trace, learner-built server, two-host comparison, enforced boundaries (+13–18h). |
