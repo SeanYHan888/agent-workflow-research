@@ -3,7 +3,7 @@
 Every web resource the course documents link to, grouped by kind, with the pages that assign it. Git repositories already pinned under [sources/](README.md#source-repositories) are omitted because they are in this repository. A link here is not an assignment: the linked course page names the section, its role and the checkpoint it serves.
 
 Regenerate after editing course documents; unversioned sites can change, so record the revision or date when assigning a section.
-165 resources.
+169 resources.
 
 
 ## Courses and lectures
@@ -179,6 +179,10 @@ Regenerate after editing course documents; unversioned sites can change, so reco
 | [Claude Code Ultimate Guide: skill design patterns](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/core/skill-design-patterns.md) | github.com | [agent-skills](../course/modules/agent-skills.md) |
 | [Claude Code Ultimate Guide: reviewable agent changes](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/workflows/reviewable-agent-changes.md) | github.com | [engineering-practice](engineering-practice.md) |
 | [Claude Code Ultimate Guide: sandbox isolation](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/security/sandbox-isolation.md) | github.com | [systems-reading-map](systems-reading-map.md) |
+| [llm.asm benchmark table](https://github.com/alesha-pro/llm.asm/blob/e7d48837421da791cb9468fd518e22e0b996d1ad/README.md#head-to-head-cpu-decode-benchmark-llmasm-vs-llamacpp-qwen3-06b-q8_0) | github.com | [efficient-inference](../course/modules/efficient-inference.md) |
+| [llm.asm](https://github.com/alesha-pro/llm.asm/tree/e7d48837421da791cb9468fd518e22e0b996d1ad) | github.com | [efficient-inference](../course/modules/efficient-inference.md) |
+| [llm.asm issue #29: independent reproduction](https://github.com/alesha-pro/llm.asm/issues/29) | github.com | [model-inference](../course/modules/model-inference.md), [efficient-inference](../course/modules/efficient-inference.md) |
+| [llm.asm `shared/syscalls.asm`](https://github.com/alesha-pro/llm.asm/blob/e7d48837421da791cb9468fd518e22e0b996d1ad/shared/syscalls.asm) | github.com | [core-foundations](../course/modules/core-foundations.md) |
 
 ## Other references
 
