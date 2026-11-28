@@ -1,5 +1,9 @@
 # Workload forecast and scheduling method
 
+## November 28 computer-use addition — v1.14
+
+Required [M20](modules/computer-use.md) adds **13–18 directed hours**, taking **616–953 → 629–971h**. CU1 trace 2–3h, CU2 action-space comparison 5–7h, CU3 verification and evaluation 3–4h, CU4 boundary experiments 3–4h. It reuses the runner fixtures, the M4.9 code-mode evidence, M5 S1 isolation and M19 MC4 untrusted-content work without charging them again. The optional Cua pilot stays outside the total unless it substitutes for CU3. No new weekly lane, deadline or owner; the 15h cap is retained.
+
 ## November 16 feedback-to-fix loop — v1.13
 
 Required [M11 E7](modules/engineering-practice.md#feedback-to-fix-loop-e7) adds **4–6 directed hours**, taking M11 from 12–18h to 16–24h and the total from **612–947 → 616–953h**. Intake 1h, fix 1.5–2h, lesson 1–2h and defense 0.5–1h, including the selected reading. It reuses the runner and the checks from the agent review/CI lab, counted once. It has no deadline and needs no new owner: it follows the review lab in the same owner, as one project slice of about two weeks at three project hours a week.
@@ -53,7 +57,8 @@ The archived tool-cycle assessment credits M1. JS/Node has no subsequent assesse
 | M17 | 24–36 | T2 Linux service, Q1 Quattro architecture, Q2 reversible extension and C1 comparison, each 6–9h. T1 reuses existing M4 GUI work. |
 | M18 | 12–18 | AS1 selection/anatomy 2–3h, AS2 authoring 4–6h, AS3 evaluation 4–6h, AS4 maintenance/transfer 2–3h. Existing M11/M4 instruction and genuinely shared experiments count once. |
 | M19 | 13–18 | MC1 protocol trace, MC2 learner-built server, MC3 two-host and CLI/skill comparison, MC4 boundary experiments; includes A7/A8. |
-| **Total** | **616–953** | Directed study and practical work, before contingency and optional exploration. |
+| M20 | 13–18 | CU1 screenshot-loop trace, CU2 three action spaces on one task, CU3 independent check and evaluation, CU4 boundary experiments. |
+| **Total** | **629–971** | Directed study and practical work, before contingency and optional exploration. |
 
 This is a first bottom-up planning envelope, not an empirical prediction. A lower bound assumes substantial reuse and quick prerequisite mastery. The upper bound is not a guarantee: unfamiliar mathematics, full resource completion, unavailable hardware or repeated assessment gaps can exceed it. Update the affected row using observed pace, not arbitrary compression.
 
@@ -72,11 +77,11 @@ This is a first bottom-up planning envelope, not an empirical prediction. A lowe
 - **September 30 paradigms change (v1.6):** M16 adds **24–36h**, taking 518–805h to **542–841h**. P1 6–9h + P2 6–9h + P3 4–6h + P4 8–12h include the shared lab and design assessment. M2/M3/R1 syntax stays in its existing rows; M11 review/ADR introduction and M7 retry/distribution guarantees are not charged again. Reuse the existing task component and fixtures; diagnostics may credit already demonstrated design outcomes.
 - **October 4 agentic Linux change (v1.7):** M17 +24–36h and M10 +18–30h = **+42–66h**, taking 542–841h to **584–907h**. T1 source tracing remains in M4; general Linux instruction stays in M5; C1 is performed once in M17 and reused by M10. The release addition assumes one base, architecture and tested target. Image tooling and host suitability remain uncertain; C1 must check this estimate before activation. New blocks consume later course capacity; they do not add a parallel weekly lane or move existing dates.
 - Reuse R1 ownership/types in M4, N3 failure traces in M7, and S1 sandbox/permission evidence in the existing container lab. Rust channel/async evidence belongs to O3; do not assign another mandatory executor project.
-- Full original MIT labs, full Stanford coursework, Cua/tool trials, Rust beyond R1/K1–K5, Python native extensions, embedded systems and the optional TypeScript plugin project are excluded from the required total. Exploration can sample them; activating a larger elective consumes course time and changes the forecast.
+- Full original MIT labs, full Stanford coursework, Cua/tool trials beyond M20, Rust beyond R1/K1–K5, Python native extensions, embedded systems and the optional TypeScript plugin project are excluded from the required total. Exploration can sample them; activating a larger elective consumes course time and changes the forecast.
 
 ## Capacity and uncertainty
 
-The normal **15h week** provides **13h directed work** (10 core/labs + 3 project) and **2h exploration**. Thus 616–953 directed hours imply approximately **47–73 active study weeks** before contingency. A provisional **20% revision/recovery allowance** gives approximately 739–1144 directed hours, or **57–88 active study weeks**, plus explicit breaks. These are planning ranges, not an agreed finish date. The allocation between core and project work can be adjusted explicitly within the total; a project-slot bottleneck can lengthen the calendar.
+The normal **15h week** provides **13h directed work** (10 core/labs + 3 project) and **2h exploration**. Thus 629–971 directed hours imply approximately **48–75 active study weeks** before contingency. A provisional **20% revision/recovery allowance** gives approximately 755–1165 directed hours, or **58–90 active study weeks**, plus explicit breaks. These are planning ranges, not an agreed finish date. The allocation between core and project work can be adjusted explicitly within the total; a project-slot bottleneck can lengthen the calendar.
 
 Planned breaks contribute zero required hours and create no catch-up debt; record them, and the date study resumes, in the learner's own plan.
 

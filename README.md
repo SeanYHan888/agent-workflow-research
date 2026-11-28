@@ -15,7 +15,7 @@ The `--recursive` flag fetches the pinned source repositories the course reads (
 Then:
 
 1. Read the [charter](course/CHARTER.md) for how the course adapts and the 15-hour weekly budget.
-2. Skim the [roadmap](ROADMAP.md): four stages, nineteen milestones and the project route.
+2. Skim the [roadmap](ROADMAP.md): four stages, twenty milestones and the project route.
 3. Start with [M1 — the agent tool cycle](course/modules/agent-tool-cycle.md) and [M2 — programs and processes](course/modules/programs-and-processes.md).
 4. Keep your own progress record (tasks, dates, evidence) outside the course files, for example in a `private/` folder, which this repository's `.gitignore` already excludes.
 
@@ -31,7 +31,7 @@ No formal prerequisites beyond a computer and a terminal. The course teaches Jav
 | [course/projects/](course/projects/agentic-linux-distribution.md) | The distribution capstone brief and bounded course projects |
 | [materials/](materials/README.md) | Reading maps per milestone, [pinned source repositories](materials/README.md#source-repositories), [online resource index](materials/online-resources.md), version records |
 | [teaching/](teaching/README.md) | Session workflow for the teacher (human or agent) and a worked session |
-| [research/](research/README.md) | Tool investigations behind course choices: harness edit tools, skills repositories, MCP, Cua, university course fit |
+| [research/](research/README.md) | Tool investigations behind course choices: harness edit tools, skills repositories, MCP, Cua, browser agents, university course fit |
 | [GLOSSARY.md](GLOSSARY.md) · [HISTORY.md](HISTORY.md) | Course vocabulary · where earlier plans and snapshots went |
 
 ## The milestones
@@ -39,12 +39,12 @@ No formal prerequisites beyond a computer and a terminal. The course teaches Jav
 | Stage | Milestones |
 |---|---|
 | I. Foundations | M1 agent tool cycle · M2 programs and processes · M3 typed agent · M11 engineering practice · M13 computer organization · M14 algorithms · M15 discrete mathematics · M16 programming paradigms |
-| I–II. Agent workflows | M18 agent skills · M19 Model Context Protocol |
+| I–II. Agent workflows | M18 agent skills · M19 Model Context Protocol · M20 computer use |
 | II. Reliable single-host systems | M4 agent harnesses · M5 Linux, OS, networks and security · M6 model inference · M12 Rust and a small compiler |
 | III. Distributed systems | M7 durable distributed work and message brokers · M8 Kubernetes · M9 efficient and distributed inference |
 | II–IV. Agentic Linux and capstone | M17 T3 Code and Omarchy Quattro · M10 publish and defend an agent-first Linux distribution |
 
-Estimated total: 616–953 directed hours at about 15 hours a week ([forecast](course/WORKLOAD.md)). Milestones are learning destinations, not calendar dates; each is assessed by a working artifact, the learner's explanation and an unfamiliar change ([rubric](course/ASSESSMENT.md)).
+Estimated total: 629–971 directed hours at about 15 hours a week ([forecast](course/WORKLOAD.md)). Milestones are learning destinations, not calendar dates; each is assessed by a working artifact, the learner's explanation and an unfamiliar change ([rubric](course/ASSESSMENT.md)).
 
 ## For agents teaching this course
 

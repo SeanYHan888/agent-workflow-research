@@ -13,6 +13,7 @@ One guide per milestone: outcomes and checkpoints, entry requirements, a project
 | I–II. Language and systems | M12. Build and explain a small compiler (R1, K1–K5) | [Systems foundations](systems-foundations.md#m12--rust-and-compiler-construction-6095h-total) |
 | I–II. Agent workflows | M18. Design and evaluate reusable agent skills | [Agent skills](agent-skills.md) |
 | I–II. Agent workflows | M19. Connect, expose and secure tools with MCP | [Model Context Protocol](mcp.md) |
+| II. Agent workflows | M20. Operate a browser and a desktop through an agent | [Computer use](computer-use.md) |
 | II. Single-host systems | M4. Explain real harnesses and integration boundaries | [Agent harnesses](agent-harnesses.md) |
 | II. Single-host systems | M5. Operate an isolated service on Linux (O1–O3, N1–N3, S1) | [Systems foundations](systems-foundations.md) |
 | II. Single-host systems | M6. Explain and measure model inference | [Model inference](model-inference.md) |

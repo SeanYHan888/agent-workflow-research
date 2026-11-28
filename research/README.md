@@ -9,7 +9,8 @@ These investigations preserve findings and open questions. Inclusion here does n
 | [Five agent-skill collections](agent-skills-review-2026-10-16.md) | October 16 review of Matt Pocock, pstack, HumanLayer, Emil Kowalski and Addy Osmani; current per-skill purposes, dependencies and M18 selections |
 | [Feedback-to-fix workflows](feedback-to-fix-workflow-2026-11-15.md) | November 15 review of a talk, pstack and magpie: what lets an agent turn a public report into a shipped fix; source record for required M11 E7, adopted November 16 (v1.13) |
 | [Matt Pocock skills](matt-pocock-skills-course-fit.md) | Source-pinned survey of eleven engineering skills for M11, including review-coverage limits |
-| [Cua course fit](cua-course-fit.md) | I006 optional computer-use lab; runtime feasibility and bounded experiment |
+| [“The Bitter Lesson of Browser Use”](browser-use-bitter-lesson-2026-11-28.md) | November 28 review of a vendor post on browser agents: lessons, claims checked against primary sources and what it omits; source record for required M20 (v1.14) |
+| [Cua course fit](cua-course-fit.md) | I006 optional computer-use lab; runtime feasibility and bounded experiment. An optional route inside M20 since v1.14 |
 | [Autonomous job pipeline](autonomous-job-pipeline-plan.md) | Applied-project proposal for coding/research jobs, within the course project allocation when selected |
 | [Claude Tag](claude-tag-workflow-investigation.md) | Dated investigation of an existing execution route |
 | [GitHub automation](claude-github-automation-research.md) | Dated issue-triggered workflow comparison |

@@ -3,7 +3,7 @@
 Every web resource the course documents link to, grouped by kind, with the pages that assign it. Git repositories already pinned under [sources/](README.md#source-repositories) are omitted because they are in this repository. A link here is not an assignment: the linked course page names the section, its role and the checkpoint it serves.
 
 Regenerate after editing course documents; unversioned sites can change, so record the revision or date when assigning a section.
-144 resources.
+160 resources.
 
 
 ## Courses and lectures
@@ -80,6 +80,13 @@ Regenerate after editing course documents; unversioned sites can change, so reco
 | [pi.dev](https://pi.dev/) | pi.dev | [mcp](../course/modules/mcp.md) |
 | [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) | www.anthropic.com | [typed-agent](../course/modules/typed-agent.md), [advanced-study](advanced-study.md) |
 | [Effective context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | www.anthropic.com | [typed-agent](../course/modules/typed-agent.md), [advanced-study](advanced-study.md) |
+| [Gemini computer use](https://aistudio.google.com/docs/computer-use) | aistudio.google.com | [computer-use](../course/modules/computer-use.md) |
+| [Best practices for computer and browser use](https://claude.com/resources/articles/best-practices-for-computer-and-browser-use-with-claude) | claude.com | [computer-use](../course/modules/computer-use.md) |
+| [WebMCP](https://developer.chrome.com/docs/ai/webmcp) | developer.chrome.com | [computer-use](../course/modules/computer-use.md) |
+| [computer use tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | platform.claude.com | [computer-use](../course/modules/computer-use.md) |
+| [Playwright](https://playwright.dev/) | playwright.dev | [computer-use](../course/modules/computer-use.md) |
+| [`CDPSession`](https://playwright.dev/docs/api/class-cdpsession) | playwright.dev | [computer-use](../course/modules/computer-use.md) |
+| [agent-browser](https://agent-browser.dev/snapshots) | agent-browser.dev | [computer-use](../course/modules/computer-use.md) |
 
 ## Linux, networks, containers and Kubernetes
 
@@ -164,6 +171,9 @@ Regenerate after editing course documents; unversioned sites can change, so reco
 | [SDE interview roadmap](https://github.com/aasthas2022/SDE-Interview-and-Prep-Roadmap) | github.com | [versions](versions.md) |
 | [SDE roadmap: System Design](https://github.com/aasthas2022/SDE-Interview-and-Prep-Roadmap/tree/main/System%20Design) | github.com | [resource-catalog](resource-catalog.md) |
 | [task documentation](https://github.com/can1357/oh-my-pi/blob/main/docs/tools/task.md) | github.com | [resource-catalog](resource-catalog.md) |
+| [reference container](https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo) | github.com | [computer-use](../course/modules/computer-use.md) |
+| [Playwright CLI](https://github.com/microsoft/playwright-cli) | github.com | [computer-use](../course/modules/computer-use.md) |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | github.com | [computer-use](../course/modules/computer-use.md) |
 
 ## Other references
 
@@ -194,3 +204,9 @@ Regenerate after editing course documents; unversioned sites can change, so reco
 | [Cornell CS 4120 lecture notes](https://www.cs.cornell.edu/courses/cs4120/2023sp/notes/) | www.cs.cornell.edu | [systems-reading-map](systems-reading-map.md) |
 | [OMG UML specification](https://www.omg.org/spec/UML/2.5.1/About-UML) | www.omg.org | [ood-assessment](ood-assessment.md) |
 | [orchestration page](https://www.onorca.dev/docs/cli/orchestration) | www.onorca.dev | [resource-catalog](resource-catalog.md) |
+| [CodeAct](https://arxiv.org/abs/2402.01030) | arxiv.org | [computer-use](../course/modules/computer-use.md) |
+| [The Bitter Lesson of Agent Harnesses](https://browser-use.com/posts/bitter-lesson-agent-harnesses) | browser-use.com | [computer-use](../course/modules/computer-use.md) |
+| [The Bitter Lesson of Browser Agents](https://browser-use.com/posts/bitter-lesson-browser-agents) | browser-use.com | [computer-use](../course/modules/computer-use.md) |
+| [Leaving Playwright for CDP](https://browser-use.com/posts/playwright-to-cdp) | browser-use.com | [computer-use](../course/modules/computer-use.md) |
+| [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) | incompleteideas.net | [computer-use](../course/modules/computer-use.md) |
+| [OSWorld](http://osworld-v1.xlang.ai/) | osworld-v1.xlang.ai | [computer-use](../course/modules/computer-use.md) |

@@ -95,3 +95,7 @@ The [M18 brief](modules/agent-skills.md) adds one learner-authored workflow with
 ## Model Context Protocol — required M19, October 17, 2026
 
 The [M19 brief](modules/mcp.md) adds one learner-built MCP server over the runner, a two-host comparison and boundary experiments. Create or select a progress owner at activation. The natural first slice is MC2 (server with fixtures and tests); MC3/MC4 can form a second. Each uses at most 6–9 project hours and fits 21 days at actual capacity; teaching hours come from the primary module allocation. Count shared runner, M4 Pi trace and M18 evaluation work once. No execution checklist, active project, installation or remote endpoint is created here.
+
+## Computer use — required M20, November 28, 2026
+
+The [M20 brief](modules/computer-use.md) adds one fixture task run through three action spaces, an independent final-state check and boundary experiments. Create or select a progress owner at activation. The natural first slice is CU2 (the comparison with its results table); CU3/CU4 can form a second. Each uses at most 6–9 project hours and fits 21 days at actual capacity; teaching hours come from the primary module allocation. Count shared runner fixtures, M4.9 code-mode and M19 MC4 work once. Model usage and a container runtime need separate authorization. No execution checklist, active project, installation or account is created here.

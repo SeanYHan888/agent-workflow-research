@@ -37,7 +37,7 @@ Each submodule keeps its own license; read it before copying code into your proj
 | [`agents/t3code`](sources/agents/t3code) | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | `c3b40b97f751` | MIT | M17 T3 Code case study |
 | `agents/codex` *(on demand)* | [openai/codex](https://github.com/openai/codex) | `e16b631d08cd` | Apache-2.0 | M4 required source study after smaller traces and M12 R1 |
 | `agents/opencode` *(on demand)* | [anomalyco/opencode](https://github.com/anomalyco/opencode) | `86ce19d96ecc` | MIT | Optional M4 comparison |
-| `agents/cua` *(on demand)* | [trycua/cua](https://github.com/trycua/cua) | `1cb7b6fb2415` | MIT | Optional computer-use investigation ([fit review](../research/cua-course-fit.md)) |
+| `agents/cua` *(on demand)* | [trycua/cua](https://github.com/trycua/cua) | `1cb7b6fb2415` | MIT | M20 optional sandbox/benchmark route; computer-use investigation ([fit review](../research/cua-course-fit.md)) |
 | [`skills/mattpocock-skills`](sources/skills/mattpocock-skills) | [mattpocock/skills](https://github.com/mattpocock/skills) | `49dd158d1076` | MIT | M18 skill dissection and comparison |
 | [`skills/addyosmani-agent-skills`](sources/skills/addyosmani-agent-skills) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `aeac41d4d005` | MIT | M18 comparison |
 | [`skills/cursor-plugins`](sources/skills/cursor-plugins) | [cursor/plugins](https://github.com/cursor/plugins) | `cdb3c41c9f2f` | none stated | M18 comparison (plugin packaging) |
@@ -89,6 +89,7 @@ The university selections, Claude materials and source-code studies overlap. Reu
 | M9 | Selected CS336, FlashAttention/PagedAttention papers, vLLM documentation/source; C5–C11 | [Advanced selections](advanced-study.md); controlled experiments, hardware constraints stated |
 | M17 | [T3 Code and Omarchy Quattro source map](agentic-linux.md) | Required case studies: request/service ownership, shell/IPC, reversible change and comparison; T1 reuses M4, T3OS waits for published sources |
 | M19 | [MCP course/source map](../course/modules/mcp.md), 2026-07-28 specification and schema, official TypeScript SDK/Inspector, Pi built-in MCP sources; Claude Academy A7/A8 | Build and trace one narrow server; compare hosts and alternatives. Extensions are optional depth. |
+| M20 | [Computer-use course/source map](../course/modules/computer-use.md), [browser-agent source review](../research/browser-use-bitter-lesson-2026-11-28.md), vendor computer-use documentation, Playwright and its MCP/CLI front ends; Cua on demand | Run one fixture task through three action spaces; measure, verify and contain it. No tool is pinned until CU2 is prepared. |
 | M18 | [Agent Skills course/source map](../course/modules/agent-skills.md), official format specification and [five-repository review](../research/agent-skills-review-2026-10-16.md) | Select one relevant workflow; author, evaluate and maintain it. Other collections are comparisons, not mandatory installations or completion lists. |
 | M10 | [Distribution release brief](../course/projects/agentic-linux-distribution.md), C12 reliable serving, CS329Z data/evaluation/safety selections and prior coordination/runtime materials | Integrate and defend measured behavior; no new catalog to finish |
 
