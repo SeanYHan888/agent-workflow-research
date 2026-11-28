@@ -92,6 +92,7 @@ Fixtures stay harmless and offline-first. The learner supplies and controls any 
 | [Tau `_execute_tool_call`](../../materials/sources/agents/tau/src/tau_agent/loop.py) 283–340 (`55df51608b8b`) | Python async comparison: blocked, cancelled, not-found and error results | M3.2, M3.5 |
 | [mini-swe-agent `DefaultAgent`](../../materials/sources/agents/mini-swe-agent/src/minisweagent/agents/default.py) (`04d809ceab9d`): `run` 88–124 (saves in `finally`), `query` 130–152 (step, cost and time limits) | Limits and per-step trajectory saving to compare. The full trace is M4. | M3.3, M3.4 |
 | [System Design Primer](../../materials/sources/design/system-design-primer/README.md), database and consistency sections | Supporting reading for comparing JSONL and SQLite session records | M3.4 |
+| [“The Next Scaling Problem”](https://tetral.ai/blog/the-next-scaling-problem/), sections “Write ahead of execution” and the storage model ([source review](../../research/tetral-next-scaling-problem-2026-11-28.md)) | Read after the learner's own M3.4 attempt. A production design where the model's context is rebuilt from the stored session record and compaction changes what is loaded, never what is stored. Compare its idempotency keys and lost-worker policy with the learner's. | M3.3, M3.4 |
 
 ## Hours
 

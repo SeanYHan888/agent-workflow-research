@@ -37,7 +37,7 @@ These checkpoints spell out the release brief and the roadmap row in more detail
 
 | ID | Brief step | Observable evidence |
 |---|---|---|
-| M10.1 | 1. Design brief and upstream comparison | Intended user, one workflow and one improvement compared against a plain upstream setup. Base, Rust component and VPS profile chosen. Numerical limits and a workload set before measurement. |
+| M10.1 | 1. Design brief and upstream comparison | Intended user, one workflow and one improvement compared against a plain upstream setup. Base, Rust component and VPS profile chosen. Where the agent runs (on each node, or outside the nodes and calling them as resources) is stated with the evidence that would change it. Numerical limits and a workload set before measurement. |
 | M10.2 | 2. Bootable VPS baseline | Minimal image on the supported path. First SSH connection with host identity verified. Base OS idle cost recorded separately. |
 | M10.3 | 3. Agent integration | Task entry, visible state, review, cancellation and resume, with owners named. Rust component errors, cancellation, concurrency and resource use tested. Safety-boundary tests passed. |
 | M10.4 | 4. Update and recovery | One update and one failed update recovered. A statement of what rollback restores and what needs backup. |
