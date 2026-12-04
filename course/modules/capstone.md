@@ -1,6 +1,6 @@
 # M10 — Publish and defend an agent-first Linux distribution
 
-M10 is the Stage IV capstone. It integrates the components proven across the course into a small agent-first Linux distribution for remote VPS nodes, publishes it, and defends it. This page is a guide to the module. It arranges existing requirements into checkpoints and slices. It does not restate or change them. The [release brief](../projects/agentic-linux-distribution.md) owns the version 0.1 boundary, the acceptance-evidence table and the sequence of bounded work. The [project folder](../projects/agentic-linux-distribution/README.md) owns the six goals (Rust, easy remote SSH, distributed system, agentic first, safety, lightweight) and the M1–M19 contribution map. The [roadmap](../../ROADMAP.md#stages-and-milestones) owns milestone requirements and graduation dependencies.
+M10 is the Stage IV capstone. It integrates the components proven across the course into a small agent-first Linux distribution for remote VPS nodes, publishes it, and defends it. This page is a guide to the module. It arranges existing requirements into checkpoints and slices. It does not restate or change them. The [release brief](../projects/agentic-linux-distribution.md) owns the version 0.1 boundary, the acceptance-evidence table and the sequence of bounded work. The [project folder](../projects/agentic-linux-distribution/README.md) owns the six goals (Rust, easy remote SSH, distributed system, agentic first, safety, lightweight) and the M1–M20 contribution map. The [roadmap](../../ROADMAP.md#stages-and-milestones) owns milestone requirements and graduation dependencies.
 
 ## Useful result
 
@@ -14,7 +14,7 @@ These choices stay open: the Linux base and distribution name; the image or inst
 
 ## Graduation gates and slice entry
 
-- **Final M10 assessment** needs, per the [roadmap dependencies](../../ROADMAP.md#dependencies-and-flexibility): the M19 MCP boundary decision, M18 skill evaluation and maintenance, M17 design and comparison, M7 durable work, M8 deployment, M9 serving and evaluation, M11 review/acceptance/recovery, M12 compiler work, M13–M15 foundations and M16 comparative design. The compiler and the M13–M16 teaching artifacts remain graduation requirements but need not ship in the image.
+- **Final M10 assessment** needs, per the [roadmap dependencies](../../ROADMAP.md#dependencies-and-flexibility): the M20 computer-use boundary decision, the M19 MCP boundary decision, M18 skill evaluation and maintenance, M17 design and comparison, M7 durable work, M8 deployment, M9 serving and evaluation, M11 review/acceptance/recovery, M12 compiler work, M13–M15 foundations and M16 comparative design. The compiler and the M13–M16 teaching artifacts remain graduation requirements but need not ship in the image.
 - **Slices can start before the final assessment.** Packaging begins incrementally. The design brief reuses M17 C1 and M5/M6 resource evidence. The first target experiment and C1 test the effort estimate before build work begins.
 - **Uploading a release** needs separate, task-specific authorization under the [charter](../CHARTER.md). Planning and passing checks do not authorize publication, spending or provisioning.
 
@@ -24,7 +24,7 @@ Reuse the artifacts that already work and count shared evidence once. The [contr
 
 | Earlier evidence | Consumed by |
 |---|---|
-| M17 C1 comparison; M5/M6 resource measurements; M8 orchestration-cost comparison; M19 MC4 boundary decision | M10.1 |
+| M17 C1 comparison; M5/M6 resource measurements; M8 orchestration-cost comparison; M19 MC4 boundary decision; M20 CU4 boundary decision | M10.1 |
 | M5 service, SSH, permissions and isolation; M13 machine-limit reasoning | M10.2, M10.3 |
 | M2/M3 runner and typed agent; [M4](agent-harnesses.md) adapter and session ownership; M12 R1 Rust component; M18 skill where justified; M19 server | M10.3 |
 | M11 acceptance and recovery practice | M10.4, M10.6 |
@@ -37,7 +37,7 @@ These checkpoints spell out the release brief and the roadmap row in more detail
 
 | ID | Brief step | Observable evidence |
 |---|---|---|
-| M10.1 | 1. Design brief and upstream comparison | Intended user, one workflow and one improvement compared against a plain upstream setup. Base, Rust component and VPS profile chosen. Numerical limits and a workload set before measurement. |
+| M10.1 | 1. Design brief and upstream comparison | Intended user, one workflow and one improvement compared against a plain upstream setup. Base, Rust component and VPS profile chosen. Where the agent runs (on each node, or outside the nodes and calling them as resources) is stated with the evidence that would change it. Numerical limits and a workload set before measurement. |
 | M10.2 | 2. Bootable VPS baseline | Minimal image on the supported path. First SSH connection with host identity verified. Base OS idle cost recorded separately. |
 | M10.3 | 3. Agent integration | Task entry, visible state, review, cancellation and resume, with owners named. Rust component errors, cancellation, concurrency and resource use tested. Safety-boundary tests passed. |
 | M10.4 | 4. Update and recovery | One update and one failed update recovered. A statement of what rollback restores and what needs backup. |
@@ -70,7 +70,7 @@ Run these from the brief and the [capstone rubric](../ASSESSMENT.md#advanced-wor
 
 Follow the [rubric's capstone section](../ASSESSMENT.md#advanced-work-and-capstone). Record exact artifacts and revisions, the deployment topology, model/runtime/hardware conditions, correctness and errors, latency and resource use, human interventions and unresolved limitations.
 
-Apply the CS329Z-inspired criteria: a simple baseline, development cases kept separate from held-out cases, a validated scorer, and error analysis. Reason about guarantees MIT-style. The teacher introduces an unseen failure and asks for a prediction before anything runs.
+Apply the CS329Z-inspired criteria: a simple baseline, development cases kept separate from held-out cases, a validated scorer, and error analysis. The baseline includes the simplest rule that could score well: a held-out split does not show a task is hard when a few input fields determine the label, as in the kernel-patching evaluation examined in the [llm.asm source review](../../research/llm-asm-review-2026-11-28.md#what-was-checked). Reason about guarantees MIT-style. The teacher introduces an unseen failure and asks for a prediction before anything runs.
 
 Artifacts generated by an agent, a booting image or public availability do not establish mastery. Apply the [M11 acceptance practice](engineering-practice.md) to the release candidate itself.
 
@@ -82,6 +82,7 @@ Artifacts generated by an agent, a booting image or public availability do not e
 | [M17 module](agentic-linux.md), [source map](../../materials/agentic-linux.md), [Omarchy checkout](../../materials/sources/linux/omarchy/README.md), [T3 Code background service](../../materials/sources/agents/t3code/docs/user/background-service.md) | Case studies for C1. Studying them does not require forking either product. | M10.1, M10.3 |
 | [Build-first options](../projects/agentic-linux-distribution/BUILD-FIRST-OPTIONS.md) | Unselected routes and their packaging-gap analysis | M10.1, M10.2 |
 | [M19 distribution connection](mcp.md#connection-to-the-distribution) | Whether an MCP surface ships, and its transport | M10.1, M10.3 |
+| [M20 distribution connection](computer-use.md#connection-to-the-distribution) | Whether an isolated browser surface ships, and its limits | M10.1, M10.3 |
 | [Shared capstone plan](../../materials/advanced-study.md#shared-capstone-one-agent-one-model-server-visible-evidence) | A timeline from agent to model server, with measured, inferred and unavailable timings labeled | M10.5 |
 | [CS329Z S4](../../materials/university-course-integration.md#required-stanford-selections--m3m4m7m10), [fit review](../../research/stanford-cs329z-course-fit.md), [MIT fit review](../../research/mit-65840-course-fit.md) | Evaluation discipline and reasoning about guarantees | M10.5, M10.7 |
 | [Cua course fit](../../research/cua-course-fit.md) | Optional: independent final-state evaluation of an unfamiliar task | M10.5 (optional) |

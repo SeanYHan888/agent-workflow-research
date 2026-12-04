@@ -37,7 +37,7 @@ OSTEP remains the primary OS source for O1–O3; selected chapters on process AP
 | [Kurose/Ross Wireshark labs](https://gaia.cs.umass.edu/kurose_ross/wireshark.php) | N1/N2 application, transport and network observations | Use controlled personal traffic or published trace fixtures; state what the trace does and does not prove. |
 | [Tokio framing tutorial](https://tokio.rs/tokio/tutorial/framing) | N1 incremental parsing of messages from a byte stream | A learner-authored bounded protocol fixture; exact APIs checked against the chosen crate version at activation. |
 
-Apply the existing Linux permission, sandbox, service and networking references in [the resource catalog](resource-catalog.md) to S1 and N3. These are enforced access/failure experiments, not a requirement to write cryptography, a kernel or a complete TCP implementation.
+Apply the existing Linux permission, sandbox, service and networking references in [the resource catalog](resource-catalog.md) to S1 and N3. For S1's sandbox boundary, the Claude Code Ultimate Guide's [sandbox isolation](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/security/sandbox-isolation.md) page (sections 1–2 and 6, read at `71b3787` on November 28, 2026) is an optional survey of isolation approaches for coding agents; it is a community summary of vendor documentation, so the enforced experiment remains the evidence. These are enforced access/failure experiments, not a requirement to write cryptography, a kernel or a complete TCP implementation.
 
 ## Storage and transactions — M7
 

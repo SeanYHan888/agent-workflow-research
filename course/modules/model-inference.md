@@ -46,6 +46,8 @@ Each increment follows the [session workflow](../../teaching/README.md#prepare-a
 - Reuse a cache across two prompts without reset; explain the output.
 - Remove the stop token or set temperature above zero without a seed; predict, then observe termination and reproducibility.
 - Time without device synchronization or include first-call warmup; show how the reported latency changes.
+- Compare against the wrong reference: perturb the logits slightly (or switch dtype) and check both cosine similarity and the greedy token sequence against the uncached loop at 16, 32 and 64 tokens. Predict where the sequences part, then explain why a similarity near 1 does not keep the tokens identical and which reference each path should be judged against. A [published reproduction](https://github.com/alesha-pro/llm.asm/issues/29) made and then retracted this mistake ([source review](../../research/llm-asm-review-2026-11-28.md)); read it after the attempt.
+- Raise the thread count of the local backend past the hardware thread count. Predict tokens/second first, then measure and explain the result in terms of memory bandwidth and oversubscription.
 - Engine-level tool: nanochat's `Engine.generate` runs a calculator inside the token loop by forcing tokens (engine.py lines 281–297). Explain why this differs from M1, where the harness executes a tool between model requests.
 
 ## Hardware notes
@@ -63,7 +65,7 @@ A laptop CPU or Metal backend is enough for increments 1–4 with a tiny randoml
 | [nanochat `scripts/chat_web.py`](../../materials/sources/inference/nanochat/scripts/chat_web.py): `WorkerPool` (98–147), `generate_stream` (262–311), `/chat/completions` (313–382), `/health` (384–393) | Single-host streaming server with one request per worker; M9 contrasts it with continuous batching | Serve |
 | [Hugging Face cache explanation](https://huggingface.co/docs/transformers/en/cache_explanation) | First C3 reading after shapes make sense | C3 |
 | [Stanford CS336](https://cs336.stanford.edu/) resource-accounting and inference lectures | Deeper instruction, selected by topic | C4 |
-| llama.cpp or MLX LM (pinned, not checked out: `materials/sources/inference/llama.cpp` at `8ca4060b7e30`, `materials/sources/inference/mlx-lm` at `f39c4aa2af5d`; fetch with `git submodule update --init --checkout materials/sources/inference/llama.cpp`) | The one local backend for real weights | C4, Serve |
+| llama.cpp or MLX LM (pinned, not checked out: `materials/sources/inference/llama.cpp` at `59b716523f1b`, `materials/sources/inference/mlx-lm` at `3c5fda5c25b7`; fetch with `git submodule update --init --checkout materials/sources/inference/llama.cpp`) | The one local backend for real weights | C4, Serve |
 
 nanochat is pinned at `d5759400f967`. Select inference paths only; the training scripts are out of scope. Recheck line ranges if the pin changes.
 

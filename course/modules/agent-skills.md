@@ -60,3 +60,4 @@ Use the [shared rubric](../ASSESSMENT.md): artifact and reproducible results, le
 - [Agent Skills overview](https://agentskills.io/home): format and progressive loading.
 - [Agent Skills specification](https://agentskills.io/specification): metadata, structure and optional resources; reviewed October 16, 2026. Host behavior must be verified separately.
 - [Five-repository review and per-skill catalog](../../research/agent-skills-review-2026-10-16.md): source revisions, purposes, dependencies and recommended selections.
+- Optional comparison: [skill design patterns](https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/71b37871e142dd4e3ef618fce5f4a386938e8a58/guide/core/skill-design-patterns.md) from the Claude Code Ultimate Guide, read at `71b3787` on November 28, 2026. One community author's pattern list (CC BY-SA 4.0), written for Claude Code; use it to name a structure choice in the authored skill, not as a checklist.

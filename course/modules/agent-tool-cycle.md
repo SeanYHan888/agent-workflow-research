@@ -52,11 +52,11 @@ Each case needs a prediction first and an explanation afterwards. Run them again
 
 | Source (pinned submodule revision) | Role | Supports |
 |---|---|---|
-| [learn-claude-code s01 `agent_loop()`](../../materials/sources/agents/learn-claude-code/s01_agent_loop/code.py), lines 87–117, `0dcafa2ae053` | Primary trace. Lines 89–92 are the model call, 95 the assistant append, 98–102 the tool-request check and return, 108 execution through `run_bash`, and 110–117 the results paired by `tool_use_id`. | M1.1, M1.2, M1.4 |
-| [s01 `run_bash()`](../../materials/sources/agents/learn-claude-code/s01_agent_loop/code.py), lines 71–84 | Harness-side guard, timeout and truncation. Shows that errors become result text. | M1.3 |
+| [learn-claude-code s01 `agent_loop()`](../../materials/sources/agents/learn-claude-code/s01_agent_loop/code.py), lines 96–126, `448c75bb5969` | Primary trace. Lines 98–101 are the model call, 104 the assistant append, 107–111 the tool-request check and return, 117 execution through `run_bash`, and 119–126 the results paired by `tool_use_id`. | M1.1, M1.2, M1.4 |
+| [s01 `run_bash()`](../../materials/sources/agents/learn-claude-code/s01_agent_loop/code.py), lines 80–93 | Harness-side guard, timeout and truncation. Shows that errors become result text. | M1.3 |
 | [s01 README](../../materials/sources/agents/learn-claude-code/s01_agent_loop/README.md) | Short motivation, read after the learner's own prediction | M1.1 |
-| [learn-claude-code s02](../../materials/sources/agents/learn-claude-code/s02_tool_use/code.py): `safe_path` 71–75, `TOOL_HANDLERS` 143–146, dispatch 170–173 | Dispatch map, unknown-tool text and unvalidated `**block.input` | M1.3 |
-| [Tau `_execute_tool_call`](../../materials/sources/agents/tau/src/tau_agent/loop.py), lines 283–340, `55df51608b8b` | Optional comparison after M2 async: blocked, cancelled, not-found and error results | M1.3 |
+| [learn-claude-code s02](../../materials/sources/agents/learn-claude-code/s02_tool_use/code.py): `safe_path` 81–85, `TOOL_HANDLERS` 153–156, dispatch 180–183 | Dispatch map, unknown-tool text and unvalidated `**block.input` | M1.3 |
+| [Tau `_execute_tool_call`](../../materials/sources/agents/tau/src/tau_agent/loop.py), lines 356–413, `b7ccbb00941b` | Optional comparison after M2 async: blocked, cancelled, not-found and error results | M1.3 |
 
 These are third-party teaching implementations. They show the mechanism, not the full behavior of any product harness. Recheck line numbers if a submodule revision changes. The [resource catalog](../../materials/resource-catalog.md) and [advanced study](../../materials/advanced-study.md) hold the later comparison sources (nanocode for M3; mini-swe-agent, Pi and Codex for M4).
 

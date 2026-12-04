@@ -20,6 +20,7 @@ The learner explains the order of events for one run. Arbitrary task commands, s
 
 - M1 tool-cycle orientation. A language/process diagnostic decides the first lesson.
 - [M11 E1/E2](engineering-practice.md) Git inspection and recovery begin alongside M2, before substantial edits. Their time is charged to M11.
+- M2 does not have to finish before M3 starts. The two can run as one paired track on this runner, with each [M3 increment gated by specific M2 checkpoints](typed-agent.md#entry-requirements). All M2 checkpoints and the Boot.dev JavaScript completion goal remain required.
 
 ## Checkpoints
 
@@ -69,7 +70,7 @@ Increments 1, 3 and 4 match the runner slices in the [project catalog](../PROJEC
 | [Node `child_process` API](https://nodejs.org/api/child_process.html): spawn/execFile, error/exit/close, signal and timeout sections | Subprocess lifecycle and cancellation reference. Match it to the installed Node version. | M2.3, M2.5 |
 | [How to use streams](https://nodejs.org/learn/modules/how-to-use-streams), [Backpressuring in streams](https://nodejs.org/en/learn/modules/backpressuring-in-streams) | Framing and bounded consumption | M2.4 |
 | [Using the test runner](https://nodejs.org/learn/test-runner/using-test-runner) | Built-in checks for the runner | M2.5 |
-| [YDKJS Get Started](../../materials/sources/javascript/you-dont-know-js/get-started/README.md), chapters 1–3; [Scope & Closures](../../materials/sources/javascript/you-dont-know-js/scope-closures/README.md), chapters 1–3, 5 and 7–8 (`044120ef5556`) | Selected depth alongside Boot.dev: closures in callbacks and module state | M2.1, M2.2 |
+| [YDKJS Get Started](../../materials/sources/javascript/you-dont-know-js/get-started/README.md), chapters 1–3; [Scope & Closures](../../materials/sources/javascript/you-dont-know-js/scope-closures/README.md), chapters 1–3, 5 and 7–8 (`7a83c851af26`) | Selected depth alongside Boot.dev: closures in callbacks and module state | M2.1, M2.2 |
 | [YSAP Bash course](https://course.ysap.sh/), with the pinned notes on [I/O](../../materials/sources/linux/bash-course/notes/03-05-io/readme.md), [arguments](../../materials/sources/linux/bash-course/notes/06-00-bash-arguments/readme.md), [`PIPESTATUS`](../../materials/sources/linux/bash-course/notes/06-01-pipestatus/readme.md) and [trapping signals](../../materials/sources/linux/bash-course/notes/13-00-trap-signals/readme.md) (`0fb288afb1a3`) | Launcher, exit status and signals. Run labs explicitly with Bash. | M2.6 |
 | [Ubuntu networking key concepts](https://ubuntu.com/server/docs/explanation/networking/networking-key-concepts/) | Host, port and loopback vocabulary only | M2.6 |
 | [nanocode `bash()`](../../materials/sources/agents/nanocode/nanocode.py), lines 78–97 (`b009d3dbedf1`); [s01 `run_bash()`](../../materials/sources/agents/learn-claude-code/s01_agent_loop/code.py), lines 71–84 | Two harness subprocess patterns to critique, not copy | M2.3–M2.5 |

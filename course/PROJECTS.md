@@ -24,8 +24,8 @@ Later rows are families to split using the same rule, not a sequence of oversize
 |---|---|---|
 | Tool-cycle orientation | Core M1 | Trace execution and change a dispatcher; credit existing demonstrated evidence |
 | JS/Node runner | Core M2 | Relevant JS basics → task-file runner, output and failure handling |
-| Engineering delivery/recovery lab | Required M11, introduced with M2 and practiced through M3/M4 | Read-only Git inspection first; then the [agent review/CI experiment](projects/agent-review-ci-lab.md): one bounded change, seeded defects, deterministic checks, separate review, bounded repair, acceptance and recovery; ADR where justified. Up to 6 project hours over two weeks, inside the full topic's 12–18h. |
-| Small typed agent | Core M3 | Language/async/process checkpoints → validated tools, bounded loop and persistence |
+| Engineering delivery/recovery lab | Required M11, introduced with M2 and practiced through M3/M4 | Read-only Git inspection first; then the [agent review/CI experiment](projects/agent-review-ci-lab.md): one bounded change, seeded defects, deterministic checks, separate review, bounded repair, acceptance and recovery; ADR where justified. Up to 6 project hours over two weeks, inside the 12–18h for E1–E6. Then the 4–6h [E7 feedback-to-fix loop](modules/engineering-practice.md#feedback-to-fix-loop-e7) on the same artifact. |
+| Small typed agent | Core M3 | Runs beside the M2 runner as a paired track; each increment waits only for [its own M2 checkpoints](modules/typed-agent.md#entry-requirements) → validated tools, bounded loop and persistence |
 | Source/extension and real-worker adapter | Core M4 | Small-agent understanding → one source trace/extension, then a bounded worker contract |
 | Terminal and GUI collaboration | Required workflow outcomes | One reviewed real task, interruption/resume; later a bounded client/server ownership comparison |
 | Linux/runtime and coordination | Core M5/M7 | Single-host operation first; then durable two-worker recovery. Split overloaded scope at activation/reforecast. |
@@ -95,3 +95,7 @@ The [M18 brief](modules/agent-skills.md) adds one learner-authored workflow with
 ## Model Context Protocol — required M19, October 17, 2026
 
 The [M19 brief](modules/mcp.md) adds one learner-built MCP server over the runner, a two-host comparison and boundary experiments. Create or select a progress owner at activation. The natural first slice is MC2 (server with fixtures and tests); MC3/MC4 can form a second. Each uses at most 6–9 project hours and fits 21 days at actual capacity; teaching hours come from the primary module allocation. Count shared runner, M4 Pi trace and M18 evaluation work once. No execution checklist, active project, installation or remote endpoint is created here.
+
+## Computer use — required M20, November 28, 2026
+
+The [M20 brief](modules/computer-use.md) adds one fixture task run through three action spaces, an independent final-state check and boundary experiments. Create or select a progress owner at activation. The natural first slice is CU2 (the comparison with its results table); CU3/CU4 can form a second. Each uses at most 6–9 project hours and fits 21 days at actual capacity; teaching hours come from the primary module allocation. Count shared runner fixtures, M4.9 code-mode and M19 MC4 work once. Model usage and a container runtime need separate authorization. No execution checklist, active project, installation or account is created here.

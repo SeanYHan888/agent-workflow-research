@@ -15,9 +15,21 @@ The result is one agent that completes a fixture task through the runner, first 
 
 ## Entry requirements
 
-- The relevant M2 language, async, file and process checkpoints, normally M2.1–M2.5. M2.6 can finish in parallel.
+- M2 is not an entry gate. M3 starts once the M1 tool cycle is credited and runs beside M2 as a [paired track](../CHARTER.md#workload-and-teaching-rhythm) on the same artifact. Each increment needs only the M2 checkpoints in the table below, and M2.6 never gates M3.
 - [M11 E1/E2](engineering-practice.md) before substantial agent edits. E3–E6 are practiced on this artifact through M3/M4 and charged to M11.
-- Boot.dev TypeScript can run alongside the build; finishing it first is not required. The CS329Z S1 comparison waits for language/API readiness.
+- Boot.dev TypeScript can run alongside the build; finishing it first is not required. Take a TypeScript chapter after the JavaScript chapter that covers the same construct. The CS329Z S1 comparison waits for language/API readiness.
+
+| M3 increment | M2 evidence it needs first | What can proceed without it |
+|---|---|---|
+| 1. Contracts | None beyond M1; object and function basics | The whole increment. The task type and the M2.1 task fixture describe the same value, so write them together. |
+| 2. Validation | M2.1 for functions, modules and errors | Predicting which malformed fixtures the compiler catches |
+| 3. Scripted provider, bounded loop | M2.2 for awaited provider calls; M2.3 before tools run through the real runner | The loop against a tool interface backed by a stub that returns canned results |
+| 4. Persistence | M2.1 for file reads and writes; M2.3 for the kill during a tool call | Append and reload of session records without a child process |
+| 5. Cancellation | M2.5 | Cancelling a pending scripted provider call |
+| 6. Real provider and tests | M2.2; M2.5 for the cancellation tests | Scripted tests of the normal path and the validation failures |
+| 7. Baseline | Increment 3 complete | Choosing the fixture and the scoring |
+
+A stub stands in for the runner only until the matching M2 checkpoint is demonstrated. The M3 checkpoints below are assessed against the real runner, so pairing changes the order of work and leaves every M2 and M3 criterion in place.
 
 ## Checkpoints
 
@@ -76,10 +88,11 @@ Fixtures stay harmless and offline-first. The learner supplies and controls any 
 | [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents); [Effective context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | Workflow versus agent; what to put in context | M3.3, M3.7 |
 | [CS329Z S1 selection](../../materials/university-course-integration.md#required-stanford-selections--m3m4m7m10) | Components, structured I/O, simple baseline, held-out cases | M3.7 |
 | [nanocode](../../materials/sources/agents/nanocode/nanocode.py) (`b009d3dbedf1`): `TOOLS` from line 102, `run_tool` 136–140, `make_schema` 143–167, inner loop in `main` 222–259 | One-hour comparison: a registry generates schemas, exceptions become text, and the loop stops when there are no results. Schema ≠ local validation and in-memory history ≠ persistence. Name one improvement for the learner's agent. | M3.1, M3.2, M3.4 |
-| Pi (v1.4.0, `4a080252f06c`): [`AgentTool`](../../materials/sources/agents/pi/packages/agent/src/types.ts) 466–499 (execute with `AbortSignal`, `replay` at 490); [`Tool`/`Context`](../../materials/sources/agents/pi/packages/ai/src/types.ts) 762–783; [`validateToolArguments`](../../materials/sources/agents/pi/packages/ai/src/utils/validation.ts) 317–353; [`prepareToolCall` and `runLoop`](../../materials/sources/agents/pi/packages/agent/src/agent-loop.ts) 718–787 and 172–330 | A production TypeScript reference for contracts, validation, truncated-call handling (273–279) and abort paths. The full Pi trace is M4. | M3.1, M3.2, M3.4, M3.5 |
-| [Tau `_execute_tool_call`](../../materials/sources/agents/tau/src/tau_agent/loop.py) 283–340 (`55df51608b8b`) | Python async comparison: blocked, cancelled, not-found and error results | M3.2, M3.5 |
+| Pi (v1.8.0, `867444aa64f6`): [`AgentTool`](../../materials/sources/agents/pi/packages/agent/src/types.ts) 478–511 (execute with `AbortSignal`, `replay` at 502); [`Tool`/`Context`](../../materials/sources/agents/pi/packages/ai/src/types.ts) 804–825; [`validateToolArguments`](../../materials/sources/agents/pi/packages/ai/src/utils/validation.ts) 54–69 (JSON Schema through `pi-schema`, which coerces arguments before checking them); [`prepareToolCall` and `runLoop`](../../materials/sources/agents/pi/packages/agent/src/agent-loop.ts) 708–779 and 172–330 | A production TypeScript reference for contracts, validation, truncated-call handling (273–279) and abort paths. The full Pi trace is M4. | M3.1, M3.2, M3.4, M3.5 |
+| [Tau `_execute_tool_call`](../../materials/sources/agents/tau/src/tau_agent/loop.py) 356–413 (`b7ccbb00941b`) | Python async comparison: blocked, cancelled, not-found and error results | M3.2, M3.5 |
 | [mini-swe-agent `DefaultAgent`](../../materials/sources/agents/mini-swe-agent/src/minisweagent/agents/default.py) (`04d809ceab9d`): `run` 88–124 (saves in `finally`), `query` 130–152 (step, cost and time limits) | Limits and per-step trajectory saving to compare. The full trace is M4. | M3.3, M3.4 |
 | [System Design Primer](../../materials/sources/design/system-design-primer/README.md), database and consistency sections | Supporting reading for comparing JSONL and SQLite session records | M3.4 |
+| [“The Next Scaling Problem”](https://tetral.ai/blog/the-next-scaling-problem/), sections “Write ahead of execution” and the storage model ([source review](../../research/tetral-next-scaling-problem-2026-11-28.md)) | Read after the learner's own M3.4 attempt. A production design where the model's context is rebuilt from the stored session record and compaction changes what is loaded, never what is stored. Compare its idempotency keys and lost-worker policy with the learner's. | M3.3, M3.4 |
 
 ## Hours
 

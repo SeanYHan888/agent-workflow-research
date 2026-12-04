@@ -46,3 +46,10 @@ Orca's diff annotations provide a concrete correction loop: line comments can be
 Both projects provide public source and MIT licensing. Orca describes frequent releases; its orchestration guide warns that command flags evolve and directs installed agents to obtain the current full skill. Retired orchestration commands can return recovery text without taking action. Treat old blog posts and copied command recipes as version-sensitive. [Orca repository](https://github.com/stablyai/orca), [OMP repository](https://github.com/can1357/oh-my-pi), [Orchestration guide](https://www.onorca.dev/docs/cli/orchestration)
 
 Do not infer reliability or productivity from agent counts or marketing multipliers. Pilot one small feature that naturally separates into two modules. Compare with the same class of work in a single harness using elapsed time, human interventions, review minutes, integration failures, actual usage/cost, and accepted correctness. OMP + Orca is compatible and can be useful; it is not necessary merely to have parallel Claude Code/Codex workers.
+
+## Recheck — December 3, 2026
+
+Orca's latest release is v1.4.288 (December 4, 2026 UTC), and the repository is still MIT-licensed. The current documentation confirms three findings above. Structured orchestration still has to be enabled under Settings → Experimental, and the experimental Orchestration panel is temporarily unavailable. New launches still pre-fill each supported CLI's permission-bypass flag (`--dangerously-skip-permissions` for Claude, `--dangerously-bypass-approvals-and-sandbox` for Codex). Pi and OMP are still listed with auto-setup, hooks, status and structured native chat. [Orchestration](https://www.onorca.dev/docs/cli/orchestration), [Supported agents](https://www.onorca.dev/docs/agents/supported)
+
+The supported-agent list has grown well beyond the harnesses discussed here. The OMP repository and its task documentation were not rechecked. This is a documentation check, not an installation or trial.
+
