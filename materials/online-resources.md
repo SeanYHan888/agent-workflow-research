@@ -3,7 +3,7 @@
 Every web resource the course documents link to, grouped by kind, with the pages that assign it. Git repositories already pinned under [sources/](README.md#source-repositories) are omitted because they are in this repository. A link here is not an assignment: the linked course page names the section, its role and the checkpoint it serves.
 
 Regenerate after editing course documents; unversioned sites can change, so record the revision or date when assigning a section.
-169 resources.
+171 resources.
 
 
 ## Courses and lectures
@@ -73,6 +73,7 @@ Regenerate after editing course documents; unversioned sites can change, so reco
 | [Claude Code subagent documentation](https://code.claude.com/docs/en/sub-agents) | code.claude.com | [advanced-study](advanced-study.md) |
 | [Homebrew formula](https://formulae.brew.sh/formula/herdr) | formulae.brew.sh | [versions](versions.md) |
 | [latest stable upstream release](https://github.com/herdrdev/herdr/releases/tag/v0.9.0) | github.com | [versions](versions.md) |
+| [Herdr v0.9.5 release](https://github.com/herdrdev/herdr/releases/tag/v0.9.5) | github.com | [versions](versions.md) |
 | [Omarchy 3 manual](https://learn.omacom.io/2/the-omarchy-manual) | learn.omacom.io | [agentic-linux](agentic-linux.md) |
 | [2026-07-28 specification](https://modelcontextprotocol.io/specification/2026-07-28) | modelcontextprotocol.io | [mcp](../course/modules/mcp.md) |
 | [base protocol](https://modelcontextprotocol.io/specification/2026-07-28/basic) | modelcontextprotocol.io | [mcp](../course/modules/mcp.md) |
@@ -213,6 +214,7 @@ Regenerate after editing course documents; unversioned sites can change, so reco
 | [Cornell CS 4120 lecture notes](https://www.cs.cornell.edu/courses/cs4120/2023sp/notes/) | www.cs.cornell.edu | [systems-reading-map](systems-reading-map.md) |
 | [OMG UML specification](https://www.omg.org/spec/UML/2.5.1/About-UML) | www.omg.org | [ood-assessment](ood-assessment.md) |
 | [orchestration page](https://www.onorca.dev/docs/cli/orchestration) | www.onorca.dev | [resource-catalog](resource-catalog.md) |
+| [Orca supported agents](https://www.onorca.dev/docs/agents/supported) | www.onorca.dev | [resource-catalog](resource-catalog.md) |
 | [CodeAct](https://arxiv.org/abs/2402.01030) | arxiv.org | [computer-use](../course/modules/computer-use.md) |
 | [The Bitter Lesson of Agent Harnesses](https://browser-use.com/posts/bitter-lesson-agent-harnesses) | browser-use.com | [computer-use](../course/modules/computer-use.md) |
 | [The Bitter Lesson of Browser Agents](https://browser-use.com/posts/bitter-lesson-browser-agents) | browser-use.com | [computer-use](../course/modules/computer-use.md) |

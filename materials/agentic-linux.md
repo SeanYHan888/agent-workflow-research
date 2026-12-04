@@ -5,7 +5,7 @@ Checked October 4, 2026. These are sources for [M17](../course/modules/agentic-l
 | Primary source | Verified scope and teaching use |
 |---|---|
 | [T3 Code repository](https://github.com/pingdotgg/t3code) | Describes an interface for controlling agent harnesses, with desktop, web and mobile clients. Use it to locate current providers and packages. |
-| [T3 Code internals](https://github.com/pingdotgg/t3code/blob/main/docs/internals/overview.md) | Entry point for T1's request/state ownership trace. Verify the selected implementation against the documented architecture. |
+| [T3 Code internals](https://github.com/pingdotgg/t3code/blob/main/docs/internals/01_architecture.md) | Entry point for T1's request/state ownership trace. Verify the selected implementation against the documented architecture. |
 | [Linux background service](https://github.com/pingdotgg/t3code/blob/main/docs/user/background-service.md) | Primary entry for T2 service lifecycle study. Read the current commands and service scope before the lab. |
 | [Omarchy Quattro v4.0.0 release](https://github.com/omacom/omarchy/releases/tag/v4.0.0) | Documents the Quickshell-based desktop, plugin structure and move of internals to system packages. Use this release as a historical architecture reference. |
 | [Current Omarchy manual](https://omarchy.org/manual/) | User documentation for the supported release. Select installation, configuration and recovery sections after choosing the test target. |

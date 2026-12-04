@@ -65,7 +65,7 @@ A laptop CPU or Metal backend is enough for increments 1–4 with a tiny randoml
 | [nanochat `scripts/chat_web.py`](../../materials/sources/inference/nanochat/scripts/chat_web.py): `WorkerPool` (98–147), `generate_stream` (262–311), `/chat/completions` (313–382), `/health` (384–393) | Single-host streaming server with one request per worker; M9 contrasts it with continuous batching | Serve |
 | [Hugging Face cache explanation](https://huggingface.co/docs/transformers/en/cache_explanation) | First C3 reading after shapes make sense | C3 |
 | [Stanford CS336](https://cs336.stanford.edu/) resource-accounting and inference lectures | Deeper instruction, selected by topic | C4 |
-| llama.cpp or MLX LM (pinned, not checked out: `materials/sources/inference/llama.cpp` at `8ca4060b7e30`, `materials/sources/inference/mlx-lm` at `f39c4aa2af5d`; fetch with `git submodule update --init --checkout materials/sources/inference/llama.cpp`) | The one local backend for real weights | C4, Serve |
+| llama.cpp or MLX LM (pinned, not checked out: `materials/sources/inference/llama.cpp` at `59b716523f1b`, `materials/sources/inference/mlx-lm` at `3c5fda5c25b7`; fetch with `git submodule update --init --checkout materials/sources/inference/llama.cpp`) | The one local backend for real weights | C4, Serve |
 
 nanochat is pinned at `d5759400f967`. Select inference paths only; the training scripts are out of scope. Recheck line ranges if the pin changes.
 

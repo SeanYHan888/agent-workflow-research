@@ -1,5 +1,59 @@
 # Material versions
 
+## Pinned sources refreshed — December 3, 2026
+
+At the student's request ("refresh the pin" for Cua, then "update the other repos i had in this course"), every pinned source moved to its upstream default-branch head as of December 3, 2026. Pi and Omarchy moved to their newest release tags instead, so lessons still cite published versions. Seven pins already matched upstream: nanocode, mini-swe-agent, System Design Primer, System Design 101, Grokking OOD, nano-vllm and Crafting Interpreters. One pin was held back (below).
+
+| Source | Before | After | Commits |
+|---|---|---|---:|
+| learn-claude-code | `0dcafa2ae053` | `448c75bb5969` | 19 |
+| Pi | `4a080252f06c` (v1.4.0) | `867444aa64f6` (v1.8.0) | 3,335 |
+| Tau | `55df51608b8b` | `b7ccbb00941b` | 64 |
+| Claude Code public repository | `c017428c8c27` | `310ef75bcc81` | 298 |
+| T3 Code | `c3b40b97f751` | `32b4ca1e3f47` | 8,285 |
+| mattpocock/skills | `49dd158d1076` | `58af1d77d729` | 34 |
+| addyosmani/agent-skills | `aeac41d4d005` | `57d90c8b288b` | 255 |
+| cursor/plugins | `cdb3c41c9f2f` | `dd030dda751e` | 320 |
+| emilkowalski/skills | `2d228630ba14` | `f2a50de0df80` | 16 |
+| humanlayer/skills | `653b6411c1f7` | `4d69d20f6e9b` | 4 |
+| MCP specification | `ccaf9102ec5e` | `e1effa02221f` | 161 |
+| MCP TypeScript SDK | `39ae8e6192cf` | `5ee54ee30ddc` | 6 |
+| MCP Inspector | `0cac110a809e` | `2069a1a4d8c7` | 454 |
+| You Don't Know JS | `044120ef5556` | `7a83c851af26` | 2 |
+| YSAP Bash course | `0fb288afb1a3` | `7456ac0d74c9` | 1 |
+| Omarchy | `f0020448ca87` (v4.0.0) | `ac2690cd7be4` (v4.5.0) | 1,402 |
+| Codex *(on demand)* | `e16b631d08cd` | `8d3f0ef9de98` | 2,326 |
+| OpenCode *(on demand)* | `86ce19d96ecc` | `ebb8e752bbd4` | 2,422 |
+| Cua *(on demand)* | `1cb7b6fb2415` | `3ba6c9dff63e` | 2,975 |
+| vLLM *(on demand)* | `06e172b5cf88` | `90db80ed04f7` | 2,809 |
+| FlashAttention *(on demand)* | `98c1cee0ed59` | `a135446e42dc` | 68 |
+| llama.cpp *(on demand)* | `8ca4060b7e30` | `59b716523f1b` | 1,027 |
+| MLX LM *(on demand)* | `f39c4aa2af5d` | `3c5fda5c25b7` | 13 |
+| SGLang *(on demand)* | `610a74d64855` | `f5ae9ecbab62` | 3,010 |
+
+**Held back: nanochat stays at `d5759400f967`.** Upstream commit `da32e1d` deleted `scripts/chat_web.py`. M6 uses that file as its single-host serving reference, and M9 contrasts it with continuous batching. Moving the pin would remove required material. Choose a replacement before moving this pin.
+
+**Rechecked against the new pins.** Every repository-relative link from a course page into `materials/sources/` resolves. So does the one heading anchor, Pi's `mcp.md#control-tool-exposure`.
+
+- learn-claude-code added an environment prompt above the s01/s02 loops, with no change to loop logic. [M1](../course/modules/agent-tool-cycle.md) line numbers moved by 9 (s01) and 10 (s02).
+- Tau's `_execute_tool_call` is unchanged, now at lines 356–413. Line numbers were updated in M1 and [M3](../course/modules/typed-agent.md).
+- Pi v1.8.0 changed the tool contract: `Tool` and `AgentTool` take `TParameters extends object` rather than a TypeBox `TSchema`. Arguments are validated against any JSON Schema through `pi-schema`, which coerces them first, so a `"42"` string can become a number before the tool runs. M3's ranges were updated, and the row now names the coercion. The truncated-call handling (`runLoop`, lines 273–279) is unchanged. M4 and M19 now name v1.8.0.
+- T3 Code pruned its internals documentation. `overview.md` became `01_architecture.md` (which now states that the server owns terminals), and `connection-runtime.md` became `09_connection-runtime.md`. `terminal-runtime.md` was deleted, so its link was dropped. [M4](../course/modules/agent-harnesses.md) and the [M17 source map](agentic-linux.md) were updated.
+- Codex still marks `code_mode` as under development and off by default, and `CodeModeOnly` still exists. The `exec` description is now three constants, and there are several new code-mode flags. M4.9's permalinks and line numbers now point at `8d3f0ef`. The [`apply_patch` trace](../research/codex-edit-tools-2026-10-16.md) remains a dated review at `e16b631`.
+- The MCP `2026-07-28` schema received post-release corrections. Notably, invalid tool *arguments* are now documented as tool execution errors with `isError: true`, not JSON-RPC `InvalidParams`. M19 does not currently teach that distinction; use the corrected text when it comes up. The MCP repositories' license is mid-transition from MIT to Apache-2.0 (documentation CC-BY-4.0), as it already was at the old pins. The [sources table](README.md#source-repositories) now says so.
+- Cua: see the [recheck section](../research/cua-course-fit.md#recheck-at-the-december-3-2026-pin) of its fit review. The starter task, the agent package's status and the sandbox manifest all changed.
+- M18 skill repositories: all 20 skills the [source review](../research/agent-skills-review-2026-10-16.md) recommends or cites still exist, at the same paths. Skill counts are Matt Pocock 38 → 40, pstack 57 → 62, HumanLayer 7 → 7, Emil Kowalski 15 → 21 and Addy Osmani 25 → 26. The recommended Matt and pstack skills changed by a single line each. HumanLayer's `rpi` added a `references/prose.md`, and Emil's three changed modestly. Addy's four changed most (+284/−39 lines) and gained new supporting files, including an executable script, `constraint-driven-development/scripts/quality-gate.mjs`; read it before adopting that skill. The review's permalinks stay at the October 16 commits it studied.
+- The cited YDKJS chapters and YSAP notes changed little or not at all; YDKJS changed only its sponsorship README.
+
+Not rechecked: the content of on-demand repositories beyond the Codex and Cua files the course cites; vLLM, FlashAttention, llama.cpp, MLX LM, SGLang and OpenCode are cited only by commit. Re-read any assigned section at lesson preparation, as before. Dated research notes keep their original permalinks. [teaching/SESSION-01.md](../teaching/SESSION-01.md) records a September 11 session at its own commit, so its line numbers were left as they were.
+
+## Herdr and Orca checked — December 3, 2026
+
+Neither tool is a pinned source. The course uses Herdr as a terminal runtime and names Orca as a team-tool candidate.
+
+- **Herdr:** Homebrew has installed client **0.9.5**, which is the [latest stable upstream release](https://github.com/herdrdev/herdr/releases/tag/v0.9.5) (October 14, 2026). The repository license is Apache-2.0. `herdr --session terminal-practice status` reports protocol 22, no restart needed and no stale server binary. No server was running, so the next start uses 0.9.5. Nothing was installed, stopped or restarted. The 0.9.0 notes below describe the October upgrade.
+- **Orca:** the latest release is v1.4.288. The claims the course relies on (experimental orchestration, permission-bypass launch defaults, Pi and OMP support) still hold; see the [recheck](../research/omp-orca.md#recheck--december-3-2026) and the [resource catalog](resource-catalog.md).
+
 ## Pi updated to v1.4.0 — October 27, 2026
 
 At the student's request Pi moved from `71dca871bc80` (coding-agent 0.85.1, September 11) to the **v1.4.0** release tag, `4a080252f06c` (October 22), because M19 needs Pi's built-in MCP and Codemode (first shipped in 0.99/1.0). The pin is the release tag rather than main's head so lessons cite a published version.
