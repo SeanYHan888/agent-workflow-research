@@ -58,6 +58,12 @@ Each slice is one useful increment of at most 6–9 project hours, finished with
 | S5 → M10.5 (split as needed) | Evaluation run | Baseline and candidate run under fixed conditions; failure injections recorded | Write the workload, held-out cases and scoring before running |
 | S6 → M10.6 | Release packet | A clean build reproduces the artifacts; checksums match; a fresh target installs from the packet alone | List each claim the packet makes and the evidence behind it |
 
+## Agent OS design and acceptance
+
+At M10.1, answer the [process, application or user question](../projects/agentic-linux-distribution.md#agent-os-design-question) before choosing the architecture. Keep the first sketch for comparison at M10.7.
+
+Use the [five required experiments](../projects/agentic-linux-distribution.md#five-agent-os-acceptance-experiments) as the working cases for S2–S6. Start by tracing one job ID from submission to an independently recorded effect. Reuse that trace format for recovery, isolation, updates and the 20-session workload. Attach the clean restore to the release packet.
+
 ## Failure experiments
 
 Run these from the brief and the [capstone rubric](../ASSESSMENT.md#advanced-work-and-capstone). Write down the expected behavior before each injection.
@@ -67,6 +73,8 @@ Run these from the brief and the [capstone rubric](../ASSESSMENT.md#advanced-wor
 - **Safety:** a denied action, a cross-workspace attempt, untrusted task text asking for more authority, and the explicit elevation path. Check that no personal credentials appear in the image or logs.
 
 ## Defense
+
+Return to your M10.1 sketch. Use the revocation and failover scenario in the [design question](../projects/agentic-linux-distribution.md#agent-os-design-question) to explain which predictions held, what you revised and why.
 
 Follow the [rubric's capstone section](../ASSESSMENT.md#advanced-work-and-capstone). Record exact artifacts and revisions, the deployment topology, model/runtime/hardware conditions, correctness and errors, latency and resource use, human interventions and unresolved limitations.
 

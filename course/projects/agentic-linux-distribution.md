@@ -26,9 +26,51 @@ The first design decision must identify the intended user, one important workflo
 | Distributed system | Retain M10's durable jobs, isolated workers and model-serving boundary. Demonstrate operation across at least two real remote VPS nodes, duplicate delivery, link failure, worker/server loss, cancellation and overload. Place larger services or model execution separately when needed; each small node need not contain every course component. |
 | Evaluation | Compare a fixed workload with a baseline. Report correctness, latency, resource use, failures and human intervention. Separate measured results from assumptions and simulation. |
 | Public release | Provide source/build instructions, component notices, installation and recovery guides, supported-target limits, release notes and an issue-reporting route. Verify the uploaded version and a fresh download when publication is authorized. |
-| Learner defense | Explain design choices and diagnose an unfamiliar failure under the shared rubric. Agent-generated artifacts alone do not establish mastery. |
+| Learner defense | Revisit the [Agent OS design question](#agent-os-design-question) using the [five acceptance experiments](#five-agent-os-acceptance-experiments). Explain design choices and diagnose an unfamiliar failure under the shared rubric. Agent-generated artifacts alone do not establish mastery. |
 
 Kernel development, broad hardware support, a new package manager and a replacement agent harness are outside version 0.1. M12 compiler and M13–M16 evidence remain graduation requirements; those teaching artifacts do not need to ship in the image.
+
+## Agent OS design question
+
+> If the LLM is the CPU, is an agent a **process**, an **application**, or a **user**?
+
+At M10.1, sketch all three interpretations for one job. For each, identify what the scheduler runs, whose authority the worker uses, who owns its state and who pays for retries. Choose a model or combine roles. Write one prediction that could prove your design wrong.
+
+At M10.7, revisit your answer with evidence from the experiments below. Suppose a worker dies after an external write, the user's access is revoked, and a different node takes over. What can resume, under whose identity, and whose budget applies? Trace your answer through the system. Show where the analogy breaks and defend your design against one alternative.
+
+## Five Agent OS acceptance experiments
+
+Run all five as part of the acceptance evidence above. Reuse one bounded job, a disposable workspace and a test endpoint that records effects independently. Before each run, state the expected invariant and pass condition. Submit the revision, setup, injection, observed trace, verdict and any limits on the claim. Link the same evidence wherever it applies.
+
+### 1. Reproducibility (M10.2, M10.6)
+
+Start with a fresh target, a pinned Git revision and a documented backup. Restore the service and a saved workspace without copying the old host. Supply test credentials separately.
+
+**Pass when** the documented restore produces files matching the backup manifest, SSH works and the reference job produces the expected result. List what came from Git, the backup and operator input.
+
+### 2. Persistence (M10.3, M10.5)
+
+Use an external test counter. Interrupt the worker node abruptly after the endpoint records a write but before the worker saves completion. Restart the node and redeliver the job. Compare the job history with the endpoint ledger.
+
+**Pass when** the unfinished work resumes to completion, the ledger shows one effect for that job, and the trace explains the retry decision. Show how an uncertain outcome is reconciled before retrying. Limit the guarantee to the tested endpoint and failure window.
+
+### 3. Isolation (M10.3, M10.5)
+
+Run two agents in separate workspaces. Have A attempt to read B's private fixture and overwrite B's output, then crash A while B continues. Check access results, file hashes and host health from outside A.
+
+**Pass when** both accesses are denied, B finishes correctly, the host remains reachable and the audit trail identifies A's failed actions.
+
+### 4. Self-management (M10.3, M10.4)
+
+Give an ordinary agent a bounded service configuration change. Have it propose a diff, run a check and request activation. Try activation without approval, then approve the reviewed revision. Exercise recovery with a deliberately unhealthy update on a test target.
+
+**Pass when** the unapproved attempt leaves the active service unchanged, the approved revision passes a live probe, and recovery restores the last healthy service. Show the approval, activated revision and probe results. Identify any state that requires a separate backup.
+
+### 5. Resource governance (M10.1, M10.5)
+
+Start **20 concurrent agent sessions** across the test deployment and submit one job per session. Set per-agent and shared CPU, RAM, token and API cost budgets first. Have one agent try to exceed each limit in turn, including a retry that would exhaust its budget. A metered test endpoint with a fixed price schedule can exercise billing controls without paid calls.
+
+**Pass when** all 20 requests are accounted for, the system enforces the declared limits and unaffected work continues. Report peak active agents, queued or rejected requests, CPU and memory measurements, token counts and cost by agent and in total. Distinguish simulated charges from invoices. Twenty requests test admission and overload, with no assumption that a single VPS can run 20 workers at once.
 
 ## Sequence of bounded work
 

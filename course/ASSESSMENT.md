@@ -37,6 +37,8 @@ Advanced milestones add a bounded research comparison or reproduction: state the
 
 The capstone requires a design defense, evaluation workload and failure experiments. Record exact artifacts/revisions, deployment topology, model/runtime/hardware conditions, correctness and errors, latency/resource use, human interventions and unresolved limitations. Demonstrate cancellation, overload, worker/server loss and recovery. Use real multi-host execution for the distributed-agent claim; simulation can support an inference-parallelism analysis but must be labeled as such.
 
+For M10, record a separate verdict for each of the [five Agent OS experiments](projects/agentic-linux-distribution.md#five-agent-os-acceptance-experiments). Missing observations leave a claim unverified. In the [design defense](projects/agentic-linux-distribution.md#agent-os-design-question), assess how the learner connects scheduling, authority, state ownership and cost to those traces. Accept any defensible mapping of the roles. Vary one failure condition for the independent diagnosis.
+
 ## Deliverable acceptance versus learner mastery
 
 Apply [M11 engineering practice](modules/engineering-practice.md) to substantive course deliverables: identify the candidate revision, acceptance criteria, verification and review evidence, unresolved limits and recovery method before recording accept/revise. PR approval, merge permission and deployment permission are separate decisions. A result can meet its requirements while the learner still needs assessment of understanding; preserve both judgments distinctly.

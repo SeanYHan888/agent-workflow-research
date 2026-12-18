@@ -38,7 +38,7 @@ Compare a small headless node with an optional richer client or controller. Deci
 | M7 — Storage and distributed work | Add durable job state, bounded queues, retries, deduplication and node recovery. Use storage and protocol experiments to defend guarantees. |
 | M8 — Kubernetes | Compare orchestration with the simpler service deployment. Measure added cost and explain when a separate controller or cluster is justified. |
 | M9 — Efficient/distributed inference | Decide where model execution should run. Use resource and latency evidence; a small VPS is not assumed to run large models locally. |
-| M10 — Integration and release | Combine the proven parts, validate the six goals on remote VPS nodes, and publish the supported distribution and recovery guide. |
+| M10 — Integration and release | Combine the proven parts, validate the six goals on remote VPS nodes, run the [five experiments](../agentic-linux-distribution.md#five-agent-os-acceptance-experiments), defend the [agent model](../agentic-linux-distribution.md#agent-os-design-question) and publish the supported distribution and recovery guide. |
 | M11 — Engineering practice | Apply Git, tests, review, CI, release acceptance and recovery to each useful project change. |
 | M12 — Rust and compilers | Use Rust foundations for a suitable systems component. Compiler work teaches parsing, validation and execution semantics; the teaching compiler can remain a separate learning artifact. |
 | M13 — Computer organization | Explain memory/CPU limits, binaries, caches and loading when diagnosing a small node. |

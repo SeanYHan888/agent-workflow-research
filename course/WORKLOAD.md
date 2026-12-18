@@ -1,5 +1,9 @@
 # Workload forecast and scheduling method
 
+## December 17 capstone acceptance — v1.15
+
+The [five M10 experiments](projects/agentic-linux-distribution.md#five-agent-os-acceptance-experiments) share the existing install, recovery, isolation, update and overload runs. Use the design brief and defense for the role comparison. Keep **53–85h for M10** and **629–971h total** provisionally. At M10.1 check that the existing worker, fault fixtures and usage meter support the 20-session run. Reforecast any missing instrumentation before scheduling the slice.
+
 ## November 28 computer-use addition — v1.14
 
 Required [M20](modules/computer-use.md) adds **13–18 directed hours**, taking **616–953 → 629–971h**. CU1 trace 2–3h, CU2 action-space comparison 5–7h, CU3 verification and evaluation 3–4h, CU4 boundary experiments 3–4h. It reuses the runner fixtures, the M4.9 code-mode evidence, M5 S1 isolation and M19 MC4 untrusted-content work without charging them again. The optional Cua pilot stays outside the total unless it substitutes for CU3. No new weekly lane, deadline or owner; the 15h cap is retained.
