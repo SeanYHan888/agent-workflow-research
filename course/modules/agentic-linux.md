@@ -6,7 +6,7 @@ Dedicated course accepted October 4, 2026. The student selected an agent-first L
 
 Explain how an agent interface and its execution service connect to Linux hosts, including a desktop case study and headless remote VPS use. Use source traces and controlled experiments to choose the design of the student's distribution. Define “agent-first” through observable behavior: the user can start work, inspect its state, set access limits, interrupt execution, review changes and recover after failure.
 
-T3 Code and Omarchy are required case studies. The distribution's base, interface and package choices remain open until the comparison. The [six project goals](../projects/agentic-linux-distribution/README.md) guide that comparison. Omarchy desktop study informs interface and extension design; the VPS node must also work without a graphical session. T3 Code and model serving need not run on every node. The student's view that these projects lead this area is a reason to study them, not a verified ranking. T3OS is teased, according to the student's clarification; no published specification or release was supplied. Revisit it at course entry if official material is available. It is not a prerequisite.
+T3 Code and Omarchy are required case studies. The distribution's base, interface and package choices remain open until the comparison. The [six project goals](../projects/agentic-linux-distribution/README.md) guide that comparison. Omarchy desktop study informs interface and extension design; the VPS node must also work without a graphical session. T3 Code and model serving need not run on every node. See the [historical T3OS note](../../materials/agentic-linux.md#t3os-status) for the original proposal.
 
 ## Course blocks and evidence
 

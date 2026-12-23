@@ -22,7 +22,7 @@ The Kubernetes half of the [project route](../../ROADMAP.md#project-route) row *
 |---|---|---|---:|
 | M8.1 | Workload lifecycle: Pods, Deployments/ReplicaSets, Jobs, desired state and controller reconciliation | Learner-written manifests; a deleted Pod replaced as predicted; ownership chain from Deployment to Pod explained | 4–6 |
 | M8.2 | Scheduling and resources: requests/limits, node fit, QoS, eviction; relation to M5 cgroups | One unschedulable Pod diagnosed from events; one memory-limit kill explained with reference to the M5 limit lab | 3–5 |
-| M8.3 | Service discovery and networking: Services, endpoints, cluster DNS, readiness, network policy | Name-based reachability from a client Pod; a failing readiness probe removes the endpoint; DNS, endpoint and application failures diagnosed separately | 4–7 |
+| M8.3 | Service discovery and networking: Services, endpoints, cluster DNS, readiness, network policy | Name-based reachability from a client Pod; a failing readiness probe excludes the backend from normal new traffic under default Service settings; DNS, endpoint and application failures diagnosed separately | 4–7 |
 | M8.4 | Configuration and secrets: ConfigMaps, Secrets, environment versus mounted files, change propagation | A missing or wrong config diagnosed from Pod status; fixture-only secret; the learner states what Secret storage does and does not protect in the chosen cluster | 2–4 |
 | M8.5 | Persistent state: volumes, PersistentVolumeClaims, StatefulSet identity; relation to M7 D1–D3 | Job state survives Pod replacement on a claim but not on an ephemeral volume; storage assumptions of the local provisioner stated | 3–5 |
 | M8.6 | Rollout and recovery: rolling update, probes, rollback, restart policy; comparison with single-host operation | A bad image or config rollout stopped and rolled back; a restarted job's duplicate effect handled by M7 idempotency; comparison table versus the M5 deployment | 4–8 |
@@ -36,8 +36,8 @@ Each increment follows the [session workflow](../../teaching/README.md#prepare-a
 | Increment | Deliverable | Acceptance check | Learner's first action | Timebox |
 |---|---|---|---|---|
 | 1. Desired state | Deployment for the existing worker image | Deleting the Pod yields a new one; the learner names the replacing controller | Write down what should happen when the Pod is deleted, then apply | 1–2 sessions |
-| 2. Fit and limits | Requests/limits matching measured M5 usage | An over-request stays Pending with an explained event; an over-limit process is killed as predicted | Pick requests and limits from M5 measurements and justify them | 1–2 sessions |
-| 3. Reachable by name | Service plus a client Pod, with a readiness probe | Client reaches the service by DNS name; a failed probe removes it from endpoints | Predict the DNS name and which endpoints will exist | 2 sessions |
+| 2. Fit and limits | Requests/limits matching measured M5 usage | A request larger than any available node can fit stays Pending. Explain a memory-limit OOM kill from status and events. CPU saturation under a quota should show throttling | Pick requests and limits from M5 measurements and justify them | 1–2 sessions |
+| 3. Reachable by name | Service plus a client Pod, with a readiness probe | Client reaches the service by DNS name; after readiness fails, inspect EndpointSlice conditions and test fresh connections | Predict the DNS name and which endpoints will exist | 2 sessions |
 | 4. Config and state | ConfigMap/Secret wiring and a claim for job state | State survives Pod replacement; a deliberately missing key is diagnosed from status | Sketch which data must outlive a Pod and why | 2 sessions |
 | 5. Rollout and compare | Rolling update, failed rollout and rollback, plus a comparison note | Rollback restores service; the comparison covers restart, logs, limits, reachability and state against M5 | Predict how a bad image tag will surface during rollout | 2–3 sessions |
 
@@ -45,13 +45,15 @@ Each increment follows the [session workflow](../../teaching/README.md#prepare-a
 
 - Crash-looping container from a bad command or config; read status, events and previous logs.
 - Readiness versus liveness confusion: a slow start killed by liveness; explain the probe chosen.
-- Wrong namespace or Service selector: DNS resolves but no endpoints exist. Separate this from an application error.
+- Compare a missing Service name with a normal ClusterIP Service whose selector matches no Pods. Then fail readiness on just one backend. An address can remain in an [EndpointSlice](https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/) with `ready: false`. Check `publishNotReadyAddresses`, allow for propagation and distinguish a reused connection from a new one.
+- Check whether the network plugin enforces NetworkPolicy before attributing a refused connection to policy. Compare the same allowed and denied fixture requests before and after the change.
+- CPU quota and memory pressure behave differently. A memory-limit kill can be delayed. Distinguish a container OOM from node eviction and from a failed probe.
 - Pod killed mid-job under a restart policy: show the re-executed effect, then the M7 idempotency check that prevents a duplicate external effect. Kubernetes restart is not exactly-once.
 - Delete a Pod using an ephemeral volume, then one using a claim. Compare what survives.
 
 ## Hardware and environment notes
 
-A laptop with the M5 container runtime can run a local single-node cluster; select the tool from the official [install tools](https://kubernetes.io/docs/tasks/tools/) page at lesson preparation and record its version. A multi-node local cluster on one machine simulates nodes that share one kernel and disk; label its node-failure results as simulated. Real node loss and cross-host networking need authorized remote nodes after M5 VPS readiness. No cluster, host, provider or budget is chosen here. Use only fixture secrets.
+A laptop with the M5 container runtime can run a local single-node cluster; select the tool from the official [install tools](https://kubernetes.io/docs/tasks/tools/) page at lesson preparation and record its version. Check the [supported releases](https://kubernetes.io/releases/) and match the docs to the server minor version. Local nodes can be containers sharing a kernel or VMs with separate kernels on one physical host. Label local node-failure results as simulated. Real node loss and cross-host networking need authorized remote nodes after M5 VPS readiness. No cluster, host, provider or budget is chosen here. Use only fixture secrets.
 
 ## Materials
 

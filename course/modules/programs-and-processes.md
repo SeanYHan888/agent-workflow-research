@@ -62,6 +62,8 @@ Increments 1, 3 and 4 match the runner slices in the [project catalog](../PROJEC
 
 ## Materials
 
+Start new labs on a supported [Node.js LTS line](https://nodejs.org/en/about/previous-releases) compatible with the project (26 LTS as of December 23, 2026). Record `node --version`, OS and shell. Use the matching API docs, especially for signals, streams and the test runner. Check the release table before choosing a major version. The old odd/even release rule only describes releases through Node 26.
+
 | Source | Role | Supports |
 |---|---|---|
 | [Boot.dev Learn JavaScript](https://www.boot.dev/courses/learn-javascript) | Required completion goal, charged to M2. Prioritize errors, modules, promises, async/await and the event loop. | M2.1, M2.2 |
@@ -71,9 +73,9 @@ Increments 1, 3 and 4 match the runner slices in the [project catalog](../PROJEC
 | [How to use streams](https://nodejs.org/learn/modules/how-to-use-streams), [Backpressuring in streams](https://nodejs.org/en/learn/modules/backpressuring-in-streams) | Framing and bounded consumption | M2.4 |
 | [Using the test runner](https://nodejs.org/learn/test-runner/using-test-runner) | Built-in checks for the runner | M2.5 |
 | [YDKJS Get Started](../../materials/sources/javascript/you-dont-know-js/get-started/README.md), chapters 1–3; [Scope & Closures](../../materials/sources/javascript/you-dont-know-js/scope-closures/README.md), chapters 1–3, 5 and 7–8 (`7a83c851af26`) | Selected depth alongside Boot.dev: closures in callbacks and module state | M2.1, M2.2 |
-| [YSAP Bash course](https://course.ysap.sh/), with the pinned notes on [I/O](../../materials/sources/linux/bash-course/notes/03-05-io/readme.md), [arguments](../../materials/sources/linux/bash-course/notes/06-00-bash-arguments/readme.md), [`PIPESTATUS`](../../materials/sources/linux/bash-course/notes/06-01-pipestatus/readme.md) and [trapping signals](../../materials/sources/linux/bash-course/notes/13-00-trap-signals/readme.md) (`0fb288afb1a3`) | Launcher, exit status and signals. Run labs explicitly with Bash. | M2.6 |
+| [YSAP Bash course](https://course.ysap.sh/), with the pinned notes on [I/O](../../materials/sources/linux/bash-course/notes/03-05-io/readme.md), [arguments](../../materials/sources/linux/bash-course/notes/06-00-bash-arguments/readme.md), [`PIPESTATUS`](../../materials/sources/linux/bash-course/notes/06-01-pipestatus/readme.md) and [trapping signals](../../materials/sources/linux/bash-course/notes/13-00-trap-signals/readme.md) (`32a7026f1f01`) | Launcher, exit status and signals. Run labs explicitly with Bash. | M2.6 |
 | [Ubuntu networking key concepts](https://ubuntu.com/server/docs/explanation/networking/networking-key-concepts/) | Host, port and loopback vocabulary only | M2.6 |
-| [nanocode `bash()`](../../materials/sources/agents/nanocode/nanocode.py), lines 78–97 (`b009d3dbedf1`); [s01 `run_bash()`](../../materials/sources/agents/learn-claude-code/s01_agent_loop/code.py), lines 71–84 | Two harness subprocess patterns to critique, not copy | M2.3–M2.5 |
+| [nanocode `bash()`](../../materials/sources/agents/nanocode/nanocode.py), lines 78–97 (`b009d3dbedf1`); [s01 `run_bash()`](../../materials/sources/agents/learn-claude-code/s01_agent_loop/code.py), lines 80–93 | Two harness subprocess patterns to critique, not copy | M2.3–M2.5 |
 
 The [resource catalog](../../materials/resource-catalog.md#nodejs--required-runtime-material) records why these were selected. Use ES modules and promise-based file APIs for the build, and explain CommonJS or callback syntax when it appears in readings. Do not assign whole API references as reading.
 

@@ -26,7 +26,7 @@ Reuse the artifacts that already work and count shared evidence once. The [contr
 |---|---|
 | M17 C1 comparison; M5/M6 resource measurements; M8 orchestration-cost comparison; M19 MC4 boundary decision; M20 CU4 boundary decision | M10.1 |
 | M5 service, SSH, permissions and isolation; M13 machine-limit reasoning | M10.2, M10.3 |
-| M2/M3 runner and typed agent; [M4](agent-harnesses.md) adapter and session ownership; M12 R1 Rust component; M18 skill where justified; M19 server | M10.3 |
+| M2/M3 runner and typed agent; [M4](agent-harnesses.md) adapter and session ownership; M12 R1 Rust component; M18 skill and M19 server where justified | M10.3 |
 | M11 acceptance and recovery practice | M10.4, M10.6 |
 | M7 durable jobs, broker and failure histories; M6/M9 serving measurements; CS329Z S4 evaluation fixtures; M14/M15 queue and invariant reasoning | M10.5 |
 | M12, M13–M16 defenses and all retained evidence | M10.7 |
@@ -71,6 +71,10 @@ Run these from the brief and the [capstone rubric](../ASSESSMENT.md#advanced-wor
 - **Distributed work and limits:** duplicate delivery, link failure, worker and server loss, cancellation and overload, plus memory/disk pressure with bounded logs and queues. Do not claim exactly-once external effects; label simulated parallelism as simulation.
 - **Access and updates:** access revocation, recovery from a bad configuration over SSH, and a failed update.
 - **Safety:** a denied action, a cross-workspace attempt, untrusted task text asking for more authority, and the explicit elevation path. Check that no personal credentials appear in the image or logs.
+
+For the existing M10.5 trace, correlate one job with its attempts, tool calls, authorization decision and final effect. Use opaque IDs in place of prompts, credentials and full tool results. [OpenTelemetry GenAI conventions](https://github.com/open-telemetry/semantic-conventions-genai) are an optional vocabulary. Record the revision if used.
+
+At M10.6 compare the downloaded image digest with the release record. What evidence connects that digest to the intended source commit and builder? [Artifact attestations](https://docs.github.com/en/actions/concepts/security/artifact-attestations) are one example to evaluate. Explain what remains unknown about runtime behavior. No new publishing service is required.
 
 Optional discussion for the access and recovery run · [Can B reuse A's finding?](../../materials/agent-handoffs.md#can-b-reuse-as-finding) Compare a corrected message with a stale summary under the same final access check. Identify the evidence needed to distinguish recovery from refusal.
 

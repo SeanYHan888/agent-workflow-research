@@ -42,8 +42,8 @@ Core selection estimate: **20–28h** across stages, including overlapping tool/
 
 - MIT assumes substantial systems/programming readiness. Our M4 worker contracts and M5 operation/failure checkpoints come first; original Go labs require an additional Go/concurrency bridge. [MIT general information](https://pdos.csail.mit.edu/6.824/general.html).
 - Stanford lists NLP-course background or equivalent. Check Python/API literacy if using its Python examples, tokens/context/embeddings, basic model behavior and evaluation/data-split reasoning; use an appropriate M6 bridge for gaps. This does not require finishing every advanced M9 inference topic before studying agent design. [Stanford logistics](https://cs329z.stanford.edu/logistics.html).
-- On September 28, Stanford's first two slide sets are linked; future materials are still being released. Homework descriptions are published, with releases scheduled for October 5 and October 26. Use released sources and public readings, then recheck at lesson preparation. Detailed future handouts/tests are not assumed available. [Course schedule](https://cs329z.stanford.edu/).
-- Stanford recordings require Canvas; public reading access is distinct from formal auditing or course services. We do not depend on private recordings, grading or peer access. [Logistics](https://cs329z.stanford.edu/logistics.html).
+- The [Fall 2026 schedule](https://cs329z.stanford.edu/) now links slides and videos beyond the opening lectures. For S1 use September 30 and October 5, for S2 October 7–14, for S3 October 19 and for S4 November 4 and 11. When scoring repeated trials, distinguish at least one success in a group of attempts from success on every attempt. Report the raw outcomes and group size.
+- [Logistics](https://cs329z.stanford.edu/logistics.html) also describes Canvas access. Use public selections and verify that the chosen file opens. Private recordings, grading and peer access are unnecessary.
 
 ## Workload, overlap and assessment
 

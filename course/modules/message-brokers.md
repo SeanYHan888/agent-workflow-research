@@ -30,6 +30,18 @@ Initial topic estimate: **16–18 hours**, including shared M7 queue/retry learn
 
 Optional B1–B3 example · [The missing review](../../materials/agent-handoffs.md#reuse-the-case-in-one-lesson). Reuse the same completion IDs across a status display, queue and replayed event stream. Ask which record proves the review happened and which version it covered.
 
+## Trace one job across M7
+
+Reuse the same job ID across the [storage experiment](systems-foundations.md), broker labs and [MIT and Stanford selections](../../materials/university-course-integration.md). The D1–D3 labels in the systems guide refer to storage. MIT D1–D6 are a separate reading sequence.
+
+1. On worker loss, line up the attempt ID, lease generation, durable write, broker acknowledgement or offset and independently visible effect. Where can the caller still be uncertain?
+2. Compare bounded retry with reconciliation under the same failure. Keep the job identity fixed. Which component can actually reject a stale writer or deduplicate the effect?
+3. In the single-agent and delegated trials, keep the task, total budget and scorer fixed. Compare what was sent, what the receiver used and what completed. Count handoff failures and repeated work. A scripted replay can test delivery without establishing model quality.
+
+Optional source comparison after the attempt. In Pi’s [experimental durable harness](../../materials/sources/agents/pi/packages/durable/README.md), a tool changes its replay policy between recording intent and recovering from a crash. Predict the next action. Inspect the recovery branch in [tool.ts](../../materials/sources/agents/pi/packages/durable/src/harness/tool.ts), lines 274–305. Which two policies does it consult, and which external effect could still be unknown? Keep this package separate from the ordinary M4 loop.
+
+Use these questions inside the existing runs. Count each experiment once.
+
 ## Required reasoning and acceptance
 
 - Show a crash after the durable effect but before acknowledgement/offset commit. On retry, demonstrate application-level deduplication with a durable identity and consistent state update; a broker acknowledgement alone cannot establish the external effect happened once.

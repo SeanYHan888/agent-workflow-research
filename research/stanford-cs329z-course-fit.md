@@ -2,13 +2,15 @@
 
 Researched September 28, 2026. This is a source review and teaching recommendation for our [roadmap](../ROADMAP.md), not enrollment, course completion or a tested implementation. The parent integration decision determines required selections; this report does not activate assignments or change deadlines.
 
+**Historical development.** The release schedule below reflects September. The [updated integration map](../materials/university-course-integration.md#prerequisites-and-availability) lists later public materials. The introductory slide link now points to the university’s new location.
+
 ## What the course is and what is available
 
 Stanford **CS329Z: Engineering AI Agents**, Fall 2026, studies building compound AI applications. Its advertised sequence includes tool use, retrieval, memory, frameworks, multi-agent design, optimization, data, evaluation, safety and coding agents. The published calendar is tentative. It lists HW1 release on October 5 and HW2 release on October 26, both future as of this review. The website currently links introductory and September 28 slides; later lectures have topic descriptions and readings but no linked slides in the inspected schedule. [Official homepage and schedule](https://cs329z.stanford.edu/).
 
 The logistics page requires NLP background equivalent to courses such as CS224N/CS336. It describes HW1 as implementing an internal-assistant harness without an agent framework, and HW2 as evaluating a supplied agent. Grades combine project 40%, homework 15%, homework quizzes 15%, paper presentation 10%, and peer review 20%. Formal auditing is restricted to Stanford students. Published site materials are public; lecture recordings require Canvas login. AI is permitted for learning, debugging and critique, but substantial AI completion or copied solutions violates the course policy; quizzes are individual and closed-book. These are Stanford's rules, not an assertion of our enrollment. [Official logistics](https://cs329z.stanford.edu/logistics.html).
 
-The [introductory slides, pages 9 and 12](https://cs329z.stanford.edu/static/slides/lecture01.pdf) add useful evidence: students are expected already to understand basic LLM training/evaluation terminology, and the quiz is described there as a 15-minute oral check-in. Logistics instead says 10 minutes. Treat the exact official quiz format as unresolved until updated. Slides mention student compute support; this does not establish access for a public self-learner. The second linked slide deck could not be retrieved with the research tool; its contents were not inspected.
+The [introductory slides, pages 9 and 12](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) add useful evidence: students are expected already to understand basic LLM training/evaluation terminology, and the quiz is described there as a 15-minute oral check-in. Logistics instead says 10 minutes. Treat the exact official quiz format as unresolved until updated. Slides mention student compute support; this does not establish access for a public self-learner. The second linked slide deck could not be retrieved with the research tool; its contents were not inspected.
 
 ## Recommendation and boundaries
 

@@ -75,7 +75,7 @@ Projects can change with the course. Revise the brief and milestone mapping, ret
 
 ## Agentic Linux project family — October 4, 2026
 
-The [M17 course](modules/agentic-linux.md) and [M10 distribution brief](projects/agentic-linux-distribution.md) define the required outcomes. The [project folder and M1–M17 map](projects/agentic-linux-distribution/README.md) connect existing projects to the six goals. Prefer the current runner, agent and service as the evolving product. The whole distribution is a long-term direction; each execution slice needs its own owner at activation.
+The [M17 course](modules/agentic-linux.md) and [M10 distribution brief](projects/agentic-linux-distribution.md) define the required outcomes. The [project folder and M1–M20 map](projects/agentic-linux-distribution/README.md) connect existing projects to the six goals. Prefer the current runner, agent and service as the evolving product. The whole distribution is a long-term direction; each execution slice needs its own owner at activation.
 
 | Slice | Budget and useful result | Ownership |
 |---|---|---|

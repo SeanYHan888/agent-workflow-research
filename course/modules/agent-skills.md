@@ -33,7 +33,7 @@ Before revising the skill, the learner proposes a small set of 6–8 cases cover
 
 Keep model, harness settings, tools, fixtures and task wording fixed when comparing skill variants. Record revisions, conditions, correctness, unsupported claims, tool actions, intervention and elapsed time; record tokens/cost only when the host exposes them. Separate trigger selection from execution quality. Repeat uncertain cases within the timebox and report variation. A small sample gives local evidence, not a universal benchmark or proof of safety.
 
-Skills supply instructions; enforcement comes from the harness and operating environment. A stated tool list is not proof that a host enforces it. Test only within an isolated workspace with synthetic inputs. Inspect bundled scripts and dependencies before use. A compatibility analysis can satisfy the initial transfer study; actual cross-host success requires an observed run.
+Skills supply instructions; enforcement comes from the harness and operating environment. The [format specification](https://agentskills.io/specification) marks `allowed-tools` experimental. Record whether the host recognizes that metadata and what actually blocks an out-of-scope action. In AS4 compare the pinned `SKILL.md`, referenced files and executable helpers with the older review before enabling anything. Test only within an isolated workspace with synthetic inputs. Inspect bundled scripts and dependencies before use. A compatibility analysis can satisfy the initial transfer study; actual cross-host success requires an observed run.
 
 ## First session brief — ready after owner review
 

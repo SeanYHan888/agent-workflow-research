@@ -32,6 +32,8 @@ Run deterministic checks as required CI checks. The review agent is an additiona
 
 Bound the repair loop to **two attempts**, with a runtime/usage limit chosen before execution. If checks still fail, the reviewer cannot run, or a requirement is unresolved, report `revise` or `needs decision`; do not turn missing evidence into a pass. Do not let repair remove required checks or weaken the acceptance contract to make the run green. Keep test/contract changes visible for review.
 
+For the existing review, trace the event, checked-out commit, token permissions and exact artifact that passed. Compare the reviewed revision with the one proposed for integration. In GitHub Actions, follow the [secure use reference](https://docs.github.com/en/actions/reference/security/secure-use) for full commit SHA pins. Keep untrusted PR code out of privileged workflows, including `pull_request_target` jobs with write access.
+
 Use minimum repository permissions, avoid giving the read-only reviewer write credentials, and keep untrusted fixture code away from privileged secrets. Configure and verify required checks and human integration control in the exercise repository. Hosted workflow setup and model usage need the actual repository/account authorization at the lesson; adding this curriculum does not enable an integration, buy usage or authorize publishing. A local rehearsal can establish pipeline behavior, but must be labeled local; hosted CI evidence remains outstanding until actually run.
 
 ## Defect experiment

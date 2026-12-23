@@ -4,13 +4,15 @@ A project-first course on agentic workflows and Linux systems. You learn how cod
 
 Every session is a small build, debugging task or experiment: the learner attempts it first, the missing concept is taught at the point of need, and the session ends with observed behavior and the learner's own explanation.
 
+[December 23, 2026 course audit](materials/versions.md#december-23-2026) · [Source revisions](materials/README.md#source-repositories) · [Historical development](research/README.md)
+
 ## Get started
 
 ```bash
 git clone --recursive <this-repository-url>
 ```
 
-The `--recursive` flag fetches the pinned source repositories the course reads (Pi, mini-swe-agent, learn-claude-code, the MCP SDK, the skills collections, nanochat and others). See [materials](materials/README.md#get-the-materials) for the optional large ones and for adding them to an existing clone.
+The `--recursive` flag fetches the pinned source repositories the course reads (Pi, mini-swe-agent, learn-claude-code, the MCP SDK, the skills collections, nanochat and others). See [materials](materials/README.md#get-the-materials) for the on-demand checkouts and for adding them to an existing clone.
 
 Then:
 

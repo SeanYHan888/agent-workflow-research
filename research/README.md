@@ -1,12 +1,13 @@
 # Research and proposed applications
 
-These investigations preserve findings and open questions. Inclusion here does not add required coursework, adopt a tool, authorize deployment or certify mastery. Product facts and source checks are dated; verify them again before a current decision. [Idea intake](../course/IDEAS.md) determines placement; the [roadmap](../ROADMAP.md) owns requirements.
+**Historical development.** These investigations preserve findings and open questions at the dates and revisions studied. Use [the materials shelf](../materials/README.md) for current lessons. Inclusion here does not add required coursework, adopt a tool, authorize deployment or certify mastery. Product facts and source checks are dated; verify them again before a current decision. [Idea intake](../course/IDEAS.md) determines placement; the [roadmap](../ROADMAP.md) owns requirements.
 
 | Investigation | Purpose and current course role |
 |---|---|
 | [MIT 6.5840](mit-65840-course-fit.md) | Spring 2026 distributed-systems syllabus, actual lab dependencies and bounded M7 selection |
 | [Stanford CS329Z](stanford-cs329z-course-fit.md) | Fall 2026 agent-engineering syllabus, release/access limits and embedded design/evaluation selections |
-| [Five agent-skill collections](agent-skills-review-2026-10-16.md) | October 16 review of Matt Pocock, pstack, HumanLayer, Emil Kowalski and Addy Osmani; current per-skill purposes, dependencies and M18 selections |
+| [Codex edit tools](codex-edit-tools-2026-10-16.md) and [Claude Code edit interfaces](claude-code-edit-tools-2026-10-16.md) | Historical M4 source and interface comparisons. Recheck behavior at the assigned revision. |
+| [Five agent-skill collections](agent-skills-review-2026-10-16.md) | October 16 review of Matt Pocock, pstack, HumanLayer, Emil Kowalski and Addy Osmani; then-current per-skill purposes, dependencies and M18 selections |
 | [Feedback-to-fix workflows](feedback-to-fix-workflow-2026-11-15.md) | November 15 review of a talk, pstack and magpie: what lets an agent turn a public report into a shipped fix; source record for required M11 E7, adopted November 16 (v1.13) |
 | [Matt Pocock skills](matt-pocock-skills-course-fit.md) | Source-pinned survey of eleven engineering skills for M11, including review-coverage limits |
 | [“The Bitter Lesson of Browser Use”](browser-use-bitter-lesson-2026-11-28.md) | November 28 review of a vendor post on browser agents: lessons, claims checked against primary sources and what it omits; source record for required M20 (v1.14) |

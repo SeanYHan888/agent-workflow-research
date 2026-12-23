@@ -42,32 +42,34 @@ Each increment follows the [session workflow](../../teaching/README.md#prepare-a
 
 ## Failure experiments
 
-- Offset the cache position by one, as with the rotary offset `T0` in nanochat `GPT.forward` (lines 251–252), or break the chunk mask; observe divergence from the uncached reference and locate it.
+- Offset the cache position by one, as with the rotary offset `T0` in nanochat `GPT.forward` (lines 467–468), or break the chunk mask; observe divergence from the uncached reference and locate it.
 - Reuse a cache across two prompts without reset; explain the output.
 - Remove the stop token or set temperature above zero without a seed; predict, then observe termination and reproducibility.
 - Time without device synchronization or include first-call warmup; show how the reported latency changes.
 - Compare against the wrong reference: perturb the logits slightly (or switch dtype) and check both cosine similarity and the greedy token sequence against the uncached loop at 16, 32 and 64 tokens. Predict where the sequences part, then explain why a similarity near 1 does not keep the tokens identical and which reference each path should be judged against. A [published reproduction](https://github.com/alesha-pro/llm.asm/issues/29) made and then retracted this mistake ([source review](../../research/llm-asm-review-2026-11-28.md)); read it after the attempt.
 - Raise the thread count of the local backend past the hardware thread count. Predict tokens/second first, then measure and explain the result in terms of memory bandwidth and oversubscription.
-- Engine-level tool: nanochat's `Engine.generate` runs a calculator inside the token loop by forcing tokens (engine.py lines 281–297). Explain why this differs from M1, where the harness executes a tool between model requests.
+- Engine-level tool: nanochat's `Engine.generate` runs a calculator inside the token loop by forcing tokens (engine.py lines 244–267). Explain why this differs from M1, where the harness executes a tool between model requests.
 
 ## Hardware notes
 
-A laptop CPU or Metal backend is enough for increments 1–4 with a tiny randomly initialized configuration: shapes, cache equivalence and timing structure need no trained weights. Meaningful text and representative timings need trained weights and one modest local backend that fits memory. Choose llama.cpp **or** MLX LM, not both. nanochat's inline engine test (engine.py lines 330–384) loads a trained checkpoint and calls `torch.cuda.synchronize()`, so it does not run unchanged without CUDA; the learner writes their own fixture. Record backend, dtype and device with every measurement. Local results do not establish GPU or vLLM behavior. No host, model download, rental or budget is chosen here.
+A laptop CPU or Metal backend is enough for increments 1–4 with a tiny randomly initialized configuration: shapes, cache equivalence and timing structure need no trained weights. Meaningful text and representative timings need trained weights and one modest local backend that fits memory. Choose llama.cpp **or** MLX LM, not both. nanochat's inline engine test (engine.py from line 302) loads a trained checkpoint and calls `torch.cuda.synchronize()`, so it does not run unchanged without CUDA; the learner writes their own fixture. Record backend, dtype and device with every measurement. Local results do not establish GPU or vLLM behavior. No host, model download, rental or budget is chosen here.
 
 ## Materials
 
 | Source | Role | Checkpoint |
 |---|---|---|
 | [PyTorch basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html), selected [Hugging Face LLM course](https://huggingface.co/learn/llm-course/chapter1/1) | Tensor and model vocabulary for gaps found at entry | Bridge, C1 |
-| [nanochat `gpt.py`](../../materials/sources/inference/nanochat/nanochat/gpt.py): `CausalSelfAttention.forward` (66–109), `Block.forward` (131–134), `GPT.forward` (243–274), uncached `GPT.generate` (276–305), `estimate_flops` (204–210) | Compact decoder to trace, plus an uncached reference loop | C1, C2, C3, C4 |
-| [nanochat `engine.py`](../../materials/sources/inference/nanochat/nanochat/engine.py): `KVCache` (83–160, `insert_kv` 135–160), `sample_next_token` (164–181), `Engine.generate` (199–303: prefill 216–228, decode loop 243–303) | Cache growth, prefill/decode split, sampling and the in-engine tool | C2, C3 |
-| [nanochat `tests/test_engine.py`](../../materials/sources/inference/nanochat/tests/test_engine.py) | Example of testing cache resizing without a trained model | C3 |
-| [nanochat `scripts/chat_web.py`](../../materials/sources/inference/nanochat/scripts/chat_web.py): `WorkerPool` (98–147), `generate_stream` (262–311), `/chat/completions` (313–382), `/health` (384–393) | Single-host streaming server with one request per worker; M9 contrasts it with continuous batching | Serve |
+| [nanochat `gpt.py`](../../materials/sources/inference/nanochat/nanochat/gpt.py): `CausalSelfAttention.forward` (84–129), `Block.forward` (150–153), `GPT.forward` (459–524), uncached `GPT.generate` (from 527), `estimate_decode_flops` through `kv_read_bytes` (351–388) | Compact decoder to trace, plus an uncached reference loop | C1, C2, C3, C4 |
+| [nanochat `engine.py`](../../materials/sources/inference/nanochat/nanochat/engine.py): `KVCache` (82–137, `advance` and `prefill`), `sample_next_token` (141–157), `Engine.generate` (176–275, prefill 194–218, decode loop 225–275) | Cache growth, prefill/decode split, sampling and the in-engine tool | C2, C3 |
+| [nanochat `tests/test_engine.py`](../../materials/sources/inference/nanochat/tests/test_engine.py) | Example of testing cache initialization, copying and sampling without a trained model | C3 |
+| [Historical server at `d575940`](https://github.com/karpathy/nanochat/blob/d5759400f96789d7649e040e5f444790101baa21/scripts/chat_web.py): `WorkerPool` (98–147), `generate_stream` (262–311), `/chat/completions` (313–382), `/health` (384–393) | Read-only comparison of one request per worker. Upstream removed this script. Use the selected backend’s supported server or the learner’s own endpoint for the run | Serve |
 | [Hugging Face cache explanation](https://huggingface.co/docs/transformers/en/cache_explanation) | First C3 reading after shapes make sense | C3 |
 | [Stanford CS336](https://cs336.stanford.edu/) resource-accounting and inference lectures | Deeper instruction, selected by topic | C4 |
-| llama.cpp or MLX LM (pinned, not checked out: `materials/sources/inference/llama.cpp` at `59b716523f1b`, `materials/sources/inference/mlx-lm` at `3c5fda5c25b7`; fetch with `git submodule update --init --checkout materials/sources/inference/llama.cpp`) | The one local backend for real weights | C4, Serve |
+| llama.cpp or MLX LM (pinned, not checked out: `materials/sources/inference/llama.cpp` at `122db2b140d0`, `materials/sources/inference/mlx-lm` at `bd0c171d51c5`; fetch with `git submodule update --init --checkout materials/sources/inference/llama.cpp`) | The one local backend for real weights | C4, Serve |
 
-nanochat is pinned at `d5759400f967`. Select inference paths only; the training scripts are out of scope. Recheck line ranges if the pin changes.
+nanochat is pinned at `92d63d4e8bb4`. For cache equivalence start with a full prompt of at least two tokens, then decode one token per step. The uncached forward path asserts `T > 1`. This decoder also carries `prev_embedding` across steps. Inspect how `KVCache.prefill` copies that state. Separate occupied K/V bytes, preallocated capacity, and bytes attended to within each layer’s window. The dense formula above only counts K/V.
+
+Select inference paths only; the training scripts are out of scope. Recheck line ranges if the pin changes.
 
 ## Assessment
 

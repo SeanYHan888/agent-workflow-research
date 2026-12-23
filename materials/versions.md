@@ -1,5 +1,67 @@
 # Material versions
 
+## December 23, 2026
+
+**Teaching baseline for v1.15.** Use the [source table](README.md#source-repositories) for exact pins and the [module guides](../course/modules/README.md) for assignments. This audit covers the shareable course, including its research and teaching references. It preserves the 20 milestones, the 15-hour week, the 629–971 directed-hour forecast and the existing credit rules.
+
+### What to teach now
+
+| Area | Change to the existing lesson |
+|---|---|
+| [M1](../course/modules/agent-tool-cycle.md) · [M2](../course/modules/programs-and-processes.md) · [M3](../course/modules/typed-agent.md) | Updated source locations. Check the Node LTS line, distinguish type stripping from checking and compare the original arguments with the validated copy. |
+| [M4](../course/modules/agent-harnesses.md) · [M17](agentic-linux.md) | Compare RPC acceptance with completion, identify the isolation boundary, and check code-mode capabilities at the pin. T3 documents a Pi provider. Use the tagged Quattro shell and plugin contracts. |
+| [M5](../course/modules/systems-foundations.md) · [M7](../course/modules/message-brokers.md) · [M8](../course/modules/kubernetes.md) | Inspect effective Docker reachability, SQLite WAL assumptions, replay after worker loss, Kafka KRaft, RabbitMQ quarantine and Kubernetes readiness and resource signals. |
+| [M6](../course/modules/model-inference.md) · [M9](../course/modules/efficient-inference.md) | Trace the updated cache and previous embedding. Use the supported endpoint for live work. Compare the original attention papers with current kernel selection and vLLM scheduler code. |
+| [M10](../course/modules/capstone.md) · [M11](../course/projects/agent-review-ci-lab.md) | Connect the tested revision to the release artifact. Separate a trace of an action from evidence of its effect. The telemetry and provenance examples are optional. |
+| [M12](systems-reading-map.md) · [M13–M15](../course/modules/core-foundations.md) · [M16](../course/modules/programming-paradigms.md) | Keep the compiler, architecture, algorithms, proofs and comparative design selections. Match Rust editions and targets. Older textbooks still support the mechanisms being assessed. |
+| [M18](../course/modules/agent-skills.md) · [M19](../course/modules/mcp.md) · [M20](../course/modules/computer-use.md) | Check host support for skill metadata, use the released MCP schema and v2 SDK, inspect compatibility negotiation and secret storage, and measure browser actions separately from model calls. |
+| [University readings](university-course-integration.md) | Use the released Fall Stanford lectures and the Spring MIT schedule. Compare single and delegated runs on the same budget. |
+
+**Historical development.** Keep the early Pi debate, older MCP handshake, ZooKeeper coordination paper, Omarchy 4.0 introduction and retired nanochat web server as comparisons. The historical server remains readable at `d575940` by permalink, so it no longer blocks updates to the decoder. The original Linux stack and 160-hour schedule describe earlier plans. Dated research and [Session 01](../teaching/SESSION-01.md) retain their own observations. A historical checkout may be valuable for a trace without being a suitable installation target.
+
+### Source refresh
+
+Compared 32 Git references. Selected the highest stable numeric release tags for Pi (v1.11.0) and Omarchy (v4.6.2) and the observed default branch commits for the rest. These are reading revisions. Choose supported releases and matching documentation for runtime work. Eight pins were unchanged.
+
+| Changed source | Previous | Selected |
+|---|---|---|
+| `agents/claude-code` | `310ef75bcc81` | `c0b4966359f4` |
+| `agents/codex` | `8d3f0ef9de98` | `09f14cb3afab` |
+| `agents/cua` | `3ba6c9dff63e` | `be69a6faf0de` |
+| `agents/mini-swe-agent` | `04d809ceab9d` | `eea7bc9f9c5e` |
+| `agents/opencode` | `ebb8e752bbd4` | `32b6188ec477` |
+| `agents/pi` | `867444aa64f6` | `968e93846bea` |
+| `agents/t3code` | `32b4ca1e3f47` | `2066100e12fa` |
+| `agents/tau` | `b7ccbb00941b` | `0fb7f9ca2f9d` |
+| `compilers/craftinginterpreters` | `4a840f70f69c` | `a0b077c8e8a7` |
+| `inference/flash-attention` | `a135446e42dc` | `928cdea0aaa9` |
+| `inference/llama.cpp` | `59b716523f1b` | `122db2b140d0` |
+| `inference/mlx-lm` | `3c5fda5c25b7` | `bd0c171d51c5` |
+| `inference/nanochat` | `d5759400f967` | `92d63d4e8bb4` |
+| `inference/sglang` | `f5ae9ecbab62` | `491a8120f8d7` |
+| `inference/vllm` | `90db80ed04f7` | `5e2296e447b9` |
+| `linux/bash-course` | `7456ac0d74c9` | `32a7026f1f01` |
+| `linux/omarchy` | `ac2690cd7be4` | `ce72105dcd52` |
+| `mcp/inspector` | `2069a1a4d8c7` | `635d44578c62` |
+| `mcp/specification` | `e1effa02221f` | `fb2bcf7ed6be` |
+| `mcp/typescript-sdk` | `5ee54ee30ddc` | `67bff625f7b4` |
+| `skills/addyosmani-agent-skills` | `57d90c8b288b` | `702dac3bb228` |
+| `skills/cursor-plugins` | `dd030dda751e` | `200f83121db3` |
+| `skills/emilkowalski-skills` | `f2a50de0df80` | `82d613b20ae1` |
+| `skills/mattpocock-skills` | `58af1d77d729` | `688f28b1fffc` |
+
+### Verification and limits
+
+The link pass covered 518 distinct external targets across the course and dated research, counting each URL once without fragments. Of these, 514 returned HTTP 200 after redirects. The three RabbitMQ guides and the OMG UML specification refused the automated request but opened separately in web research. The old Stanford slide URL returned 404 and its replacement served a PDF.
+
+The audit checked the 24 default checkouts and sampled the eight on-demand sources remotely, including Codex descriptions, feature flags and patch code, vLLM scheduling and cache code, and the other repositories’ READMEs. It checked public links for reachability and reviewed selected primary sources for changing claims. A successful response can still lead to a login, a changed page or a different edition. No full upstream test suites, private course content, live model calls, cluster deployments or hardware benchmarks were validated.
+
+To repeat the offline checks, initialize the default submodules and run `python3 scripts/check_course.py` from the repository root. After a pin update, stage the gitlinks first. The check covers inline local links and heading targets, the online reading index, Git pins against the catalog, milestone references and workload totals. It excludes the verbatim provenance copies. Before teaching, verify the actual installed version, the named symbol and any permission or rollout assumptions. Revisit the affected exercise when they differ.
+
+---
+
+**Historical version records follow.** “Current”, “latest”, local installation state and line numbers below refer only to their entry dates. The December 3 nanochat hold and earlier MCP error guidance have been superseded.
+
 ## Pinned sources refreshed — December 3, 2026
 
 At the student's request ("refresh the pin" for Cua, then "update the other repos i had in this course"), every pinned source moved to its upstream default-branch head as of December 3, 2026. Pi and Omarchy moved to their newest release tags instead, so lessons still cite published versions. Seven pins already matched upstream: nanocode, mini-swe-agent, System Design Primer, System Design 101, Grokking OOD, nano-vllm and Crafting Interpreters. One pin was held back (below).

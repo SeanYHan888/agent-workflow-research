@@ -4,7 +4,7 @@ Curricular integration — September 28, 2026: [the roadmap](../ROADMAP.md) now 
 
 Added September 28, 2026 at the user's request. This expands the [existing roadmap](../ROADMAP.md) beyond exam preparation. The October 1 certification deadline does not govern this study. Advance by demonstrated understanding within the agreed 15-hour total weekly budget; no overall completion date is assumed.
 
-This is a curriculum and research plan, not a completed course or a set of exercise solutions. The original 160-hour estimate covers the earlier foundation sequence only. Existing language, terminal, GUI, Linux and team work remains useful. Obsidian retains ownership of personal progress and task evidence; these pages define the additional study scope without duplicating checklists.
+This is a curriculum and research plan, not a completed course or a set of exercise solutions. The 160-hour estimate is historical. Existing language, terminal, GUI, Linux and team work remains useful. Obsidian retains ownership of personal progress and task evidence; these pages define the additional study scope without duplicating checklists.
 
 September 28 university integration: [CS329Z selections](university-course-integration.md) strengthen agent components, harness choices, data and evaluation across M3/M4/M7/M10. Reuse this plan's artifacts and avoid duplicate experiments. Its application-level optimization does not replace C1–C12 or the CS336/vLLM inference route. MIT 6.5840 supplies distributed-systems reasoning, not a second inference curriculum.
 
@@ -21,7 +21,7 @@ flowchart TD
     A[Claude courses and practical examples] --> B[Small agent and Pi source]
     L[Existing JS / TS / Node foundations] --> B
     B --> C[Codex source plus Rust reading bridge]
-    B --> D[Optional OpenCode and local Claude comparison]
+    B --> D[Optional OpenCode and Claude behavior comparison]
     P[Python / tensors / attention] --> K[Generation and KV cache]
     K --> S[Memory, kernels and serving]
     S --> V[vLLM source and benchmark lab]
@@ -31,7 +31,7 @@ flowchart TD
 
 Use one primary learning module at a time under the charter. Keep one evolving agent and introduce a small inference implementation when M6 becomes primary. Assign Claude lessons as relevant materials; deeper source tracing follows language/async prerequisites. A preparatory inference exploration can occur in its allocated slot without activating a second primary module.
 
-Last recorded classroom status is Section 1 complete and JS/Node active; calendar dates alone do not prove later sections complete. Begin new sessions by checking the learner's current evidence.
+Begin new sessions by checking the learner's current evidence.
 
 ## Track A: official Claude courses
 
@@ -58,8 +58,8 @@ Companion readings: [Building effective agents](https://www.anthropic.com/engine
 
 | Source | Why study it | Place in the route |
 |---|---|---|
-| [nanocode](https://github.com/1rgs/nanocode) | A compact Python dispatch/loop comparison | Keep the existing pinned Section 3 selection; use only if the mechanism needs reinforcement |
-| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | Follow the agent, model and execution-environment boundaries | Keep the existing pinned Section 4 trace before larger repositories |
+| [nanocode](https://github.com/1rgs/nanocode) | A compact Python dispatch/loop comparison | Use the M3 selection; use only if the mechanism needs reinforcement |
+| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | Follow the agent, model and execution-environment boundaries | Use the M4.1 trace before larger repositories |
 | Existing [Tau](<sources/agents/tau/README.md>) and [Pi](<sources/agents/pi/README.md>) | Reuse local Python/TypeScript sources and the planned extension work | Pi is the main TypeScript reference; Tau provides a focused comparison, not a second full implementation |
 | [OpenAI Codex](https://github.com/openai/codex) | Study a production Rust harness and its CLI/integration boundaries | Required deep study after the small-agent foundation and M12 R1 Rust readiness |
 | [OpenCode](https://github.com/anomalyco/opencode) | Compare another open-source agent with the TypeScript route | Optional comparison after Pi/Codex; choose one behavior, such as session ownership or tool execution |
@@ -134,7 +134,7 @@ For ordinary full-attention caches with equal-length sequences, derive the appro
 
 Useful vLLM starting pages: [benchmarking](https://docs.vllm.ai/en/latest/benchmarking/), [prefix caching](https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/), [quantization](https://docs.vllm.ai/en/latest/features/quantization/), and [parallelism](https://docs.vllm.ai/en/latest/serving/parallelism_scaling/). Use the current documentation index to find Architecture Overview, Paged Attention, CUDA Graphs, speculative decoding and model-runner design for the pinned release.
 
-Local nanochat was found at `~/Projects/nanochat` on September 28 (now pinned at the same commit in [sources/inference/nanochat](sources/inference/nanochat/README.md)), HEAD `d5759400f96789d7649e040e5f444790101baa21`; `nanochat/gpt.py` and `nanochat/engine.py` exist. This update verified location/revision, not execution or suitability of all code paths. An existing untracked `.DS_Store` was left in place.
+The [M6 guide](../course/modules/model-inference.md#materials) separates the pinned nanochat decoder from its retired web server. Use the historical server only for an architecture comparison.
 
 ### Hardware and measurement progression
 
@@ -154,8 +154,8 @@ The capstone connects the two loops: the harness repeatedly requests model work 
 
 ## How to begin and keep the work manageable
 
-Check the current Obsidian evidence and [roadmap](../ROADMAP.md) before assigning a lesson. JS/Node was last recorded active. Use the Claude, source and inference selections at the related milestone; prepare only the next eligible module. Re-estimate actual time at milestone reviews. The expanded program has no 160-hour total or separate unbudgeted learning lanes.
+Check the current Obsidian evidence and [roadmap](../ROADMAP.md) before assigning a lesson. Use the Claude, source and inference selections at the related milestone; prepare only the next eligible module. Re-estimate actual time at milestone reviews. The expanded program has no 160-hour total or separate unbudgeted learning lanes.
 
 ## Evidence and source status
 
-Official course listings, repository landing pages and selected documentation were checked September 28, 2026. They establish availability and advertised scope, not course completion, universal correctness or a successful local build. The sequence, labs and selection judgments here are our proposed teaching design. Existing nanocode/mini-swe-agent lessons retain their earlier pins; new code traces must record a revision when taught. No model downloads, repository updates, installs, paid API calls or training/serving jobs were performed for this planning addition.
+Official course listings, repository landing pages and selected documentation were checked September 28, 2026. They establish availability and advertised scope, not course completion, universal correctness or a successful local build. The sequence, labs and selection judgments here are our proposed teaching design. Use the [current pins](README.md#source-repositories) for new traces. No model downloads, repository updates, installs, paid API calls or training/serving jobs were performed for this planning addition.

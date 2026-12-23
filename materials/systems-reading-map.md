@@ -16,6 +16,8 @@ The existing [Linux/Node/Bash resource catalog](resource-catalog.md) supplies pr
 
 ## Compiler and Rust selections — M12
 
+Record `rustc -Vv`, the Cargo edition and target triple for the R1/K5 trace. The Rust Book uses Edition 2024. An older crate can compile with the same compiler and retain different edition semantics. Match any IR or assembly example to the actual toolchain and target.
+
 | Source | Selected role | Boundary |
 |---|---|---|
 | [The Rust Programming Language](https://doc.rust-lang.org/book/) | R1: ownership, borrowing, structs/enums, errors, generics/traits/lifetimes, smart pointers and selected tests/modules | Foundation for learner implementations and M4 source reading; async mechanisms belong to M5 O3. |
