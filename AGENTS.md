@@ -14,6 +14,7 @@ Maintain the agreed 15-hour weekly budget and preserve demonstrated learning. Ro
 
 ## Project-first teaching
 
+- For every learning session in this project, load `adhd-thinking-partner` and the relevant playbook before teaching. Use an actual code path to show what the agent can do. Trace one decision at a time, including who acts, what information changes and how the result affects the next step. Ask for one prediction, then check it against observed behavior. Introduce language features and essential syntax when they explain a capability, constraint or failure. Keep the learner's explanation separate from a passing run.
 - Start from a useful behavior in the evolving agent-first Linux project. Select one small build, debugging task or experiment from the [project route](ROADMAP.md#project-route); use an isolated foundation lab when it makes the mechanism easier to learn.
 - Before teaching, name the deliverable, one observable acceptance check, the learner's next action and the timebox. Follow the [session workflow](teaching/README.md#prepare-and-teach); finish with observed output, the learner's explanation and one next step.
 - Have the learner predict, implement or investigate first. Give the smallest useful hint, then introduce the concept or source passage needed to continue. Use worked examples when requested; keep assessment evidence tied to the learner's own reasoning.

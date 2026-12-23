@@ -72,6 +72,8 @@ Run these from the brief and the [capstone rubric](../ASSESSMENT.md#advanced-wor
 - **Access and updates:** access revocation, recovery from a bad configuration over SSH, and a failed update.
 - **Safety:** a denied action, a cross-workspace attempt, untrusted task text asking for more authority, and the explicit elevation path. Check that no personal credentials appear in the image or logs.
 
+Optional discussion for the access and recovery run · [Can B reuse A's finding?](../../materials/agent-handoffs.md#can-b-reuse-as-finding) Compare a corrected message with a stale summary under the same final access check. Identify the evidence needed to distinguish recovery from refusal.
+
 ## Defense
 
 Return to your M10.1 sketch. Use the revocation and failover scenario in the [design question](../projects/agentic-linux-distribution.md#agent-os-design-question) to explain which predictions held, what you revised and why.

@@ -71,6 +71,8 @@ The university selections, Claude materials and source-code studies overlap. Reu
 
 [University integration map](university-course-integration.md): selected MIT 6.5840 and Stanford CS329Z blocks, prerequisites, overlap and assessment. These are embedded sources, not parallel full courses.
 
+[Two workers, one shared folder](agent-handoffs.md) starts with a 20-minute offline replay. Follow one report from an interrupted terminal session through workspace access, review delivery and recovery. Choose the case for the current M4, M5, M7 or M10 lesson.
+
 ## Required selections and supporting depth
 
 | Milestone | Main materials and role | Boundary |

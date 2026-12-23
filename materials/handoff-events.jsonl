@@ -1,0 +1,2 @@
+{"event":"e1","worker":"A","state":"done","job":"j1","report":"report for j1"}
+{"event":"e2","worker":"A","state":"done","job":"j2","report":"report for j2"}

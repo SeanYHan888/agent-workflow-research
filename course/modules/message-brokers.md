@@ -28,6 +28,8 @@ These are teaching examples, not exclusive product categories. RabbitMQ also sup
 
 Initial topic estimate: **16–18 hours**, including shared M7 queue/retry learning rather than counting it twice. Core lessons consume the existing 10-hour allocation. If a lab uses the 3-hour project slot, each six-hour lab is a separate two-week project, scheduled sequentially. Preserve the 15-hour weekly total and one active project. Setup overruns trigger a smaller slice or reforecast, not an unbounded project. Dates remain unassigned until readiness review; this addition does not assert that earlier forecasts still fit.
 
+Optional B1–B3 example · [The missing review](../../materials/agent-handoffs.md#reuse-the-case-in-one-lesson). Reuse the same completion IDs across a status display, queue and replayed event stream. Ask which record proves the review happened and which version it covered.
+
 ## Required reasoning and acceptance
 
 - Show a crash after the durable effect but before acknowledgement/offset commit. On retry, demonstrate application-level deduplication with a durable identity and consistent state update; a broker acknowledgement alone cannot establish the external effect happened once.
